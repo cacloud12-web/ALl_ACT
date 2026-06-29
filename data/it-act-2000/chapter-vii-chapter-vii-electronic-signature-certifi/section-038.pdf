@@ -1,0 +1,443 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 4433
+>>
+stream
+0.200025 w
+0 G
+BT
+/F10 14 Tf
+16.0999999999999979 TL
+0 g
+160.3700000000000045 769.8899999999999864 Td
+(INFORMATION TECHNOLOGY ACT, 2000) Tj
+ET
+BT
+/F11 12 Tf
+13.7999999999999989 TL
+0 g
+148.4200000000000159 745.8899999999999864 Td
+(CHAPTER VII: ELECTRONIC SIGNATURE CERTIFICATES) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0 g
+60. 721.8899999999999864 Td
+(                                                            ) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+60. 697.8899999999999864 Td
+(Section 38: Revocation of Digital Signature Certificate.) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 673.8899999999999864 Td
+(CHAPTER VII: ELECTRONIC SIGNATURE CERTIFICATES) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 657.8899999999999864 Td
+(Section 38. Revocation of Digital Signature Certificate.) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 625.8899999999999864 Td
+(\(1\) A Certifying Authority may revoke a Digital) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 609.8899999999999864 Td
+(Signature Certificate issued by it--) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 577.8899999999999864 Td
+(\(a\) where the subscriber or any other person authorised by him makes a request to that effect; or) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 545.8899999999999864 Td
+(\(b\) upon the death of the subscriber; or) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 513.8899999999999864 Td
+(\(c\) upon the dissolution of the firm or winding up of the company where the subscriber is a firm) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 497.8899999999999864 Td
+(or a company.) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 465.8899999999999864 Td
+(\(2\) Subject to the provisions of sub-section \(3\) and without prejudice to the provisions of) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 449.8899999999999864 Td
+(sub-section \(1\), a Certifying Authority may revoke a Digital Signature Certificate which has been issued) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 433.8899999999999864 Td
+(by it at any time, if it is of opinion that--) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 401.8899999999999864 Td
+(\(a\) a material fact represented in the Digital Signature Certificate is false or has been concealed;) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 369.8899999999999864 Td
+(\(b\) a requirement for issuance of the Digital Signature Certificate was not satisfied;) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 337.8899999999999864 Td
+(\(c\) the Certifying Authority's private key or security system was compromised in a manner) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 321.8899999999999864 Td
+(materially affecting the Digital Signature Certificate's reliability;) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 289.8899999999999864 Td
+(\(d\) the subscriber has been declared insolvent or dead or where a subscriber is a firm or a) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 273.8899999999999864 Td
+(company, which has been dissolved, wound-up or otherwise ceased to exist.) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 241.8899999999999864 Td
+(\(3\) A Digital Signature Certificate shall not be revoked unless the subscriber has been given an) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 225.8899999999999864 Td
+(opportunity of being heard in the matter.) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 193.8899999999999864 Td
+(\(4\) On revocation of a Digital Signature Certificate under this section, the Certifying Authority shall) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 177.8899999999999864 Td
+(communicate the same to the subscriber.) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+60. 145.8899999999999864 Td
+(EXPLANATION) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 129.8899999999999864 Td
+(\(1\) A Certifying Authority may revoke a Digital Signature Certificate issued by it-- \(a\) where the subscriber) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 113.8899999999999864 Td
+(or any other person authorised by him makes a request to that effect; or \(b\) upon the death of the subscriber;) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 97.8899999999999864 Td
+(or \(c\) upon the dissolution of the firm or winding up of the company where the subscriber is a firm or a) Tj
+ET
+BT
+/F9 11 Tf
+12.6499999999999986 TL
+0 g
+60. 81.8899999999999864 Td
+(company.) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R ]
+/Count 1
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+/F4 8 0 R
+/F5 9 0 R
+/F6 10 0 R
+/F7 11 0 R
+/F8 12 0 R
+/F9 13 0 R
+/F10 14 0 R
+/F11 15 0 R
+/F12 16 0 R
+/F13 17 0 R
+/F14 18 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+19 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20260626103310+05'30')
+>>
+endobj
+20 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000004637 00000 n 
+0000006454 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000004694 00000 n 
+0000004819 00000 n 
+0000004949 00000 n 
+0000005082 00000 n 
+0000005219 00000 n 
+0000005342 00000 n 
+0000005471 00000 n 
+0000005603 00000 n 
+0000005739 00000 n 
+0000005867 00000 n 
+0000005994 00000 n 
+0000006123 00000 n 
+0000006256 00000 n 
+0000006358 00000 n 
+0000006702 00000 n 
+0000006788 00000 n 
+trailer
+<<
+/Size 21
+/Root 20 0 R
+/Info 19 0 R
+/ID [ <5A80121EE32CFACE36EAA9DE2E475CEB> <5A80121EE32CFACE36EAA9DE2E475CEB> ]
+>>
+startxref
+6892
+%%EOF

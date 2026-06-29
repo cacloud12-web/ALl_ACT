@@ -1,0 +1,50 @@
+{
+  "source": "https://www.icai.org/post/15070",
+  "sourceLabel": "ICAI Valuation Standards 2018",
+  "introduction": [
+    {
+      "number": "PREFACE",
+      "title": "Preface to the ICAI Valuation Standards",
+      "intro": "Sets out the authority, scope, objectives and due process for ICAI Valuation Standards issued by the Valuation Standards Board. Effective for valuation reports issued on or after 1 July 2018."
+    },
+    {
+      "number": "FRAMEWORK",
+      "title": "Framework for the Preparation of Valuation Report",
+      "intro": "Establishes the framework for preparing valuation reports in accordance with ICAI Valuation Standards, including scope, compliance and structure of reports."
+    }
+  ],
+  "framework": [
+    { "number": 101, "title": "Definitions", "intro": "Defines terms used in ICAI Valuation Standards to ensure consistent interpretation across valuation engagements." },
+    { "number": 102, "title": "Valuation Bases", "intro": "Sets out valuation bases including fair value, participant specific value and liquidation value, and when each basis applies." },
+    { "number": 103, "title": "Valuation Approaches and Methods", "intro": "Describes market, income and cost approaches and commonly used valuation methods under each approach." }
+  ],
+  "engagement": [
+    {
+      "number": 201,
+      "title": "Scope of Work, Analyses and Evaluation",
+      "intro": "Prescribes requirements for scoping valuation assignments, gathering and analysing information, and evaluating data for valuation conclusions."
+    },
+    {
+      "number": 202,
+      "title": "Valuation Report and Documentation",
+      "intro": "Sets out requirements for valuation reports, documentation, disclosures and conclusions of value (single amount or range)."
+    }
+  ],
+  "assetSpecific": [
+    {
+      "number": 301,
+      "title": "Business Valuation",
+      "intro": "Applies to valuation of a business, business ownership interest or securities. Covers enterprise value, equity value and valuation approaches for going concerns."
+    },
+    {
+      "number": 302,
+      "title": "Intangible Assets",
+      "intro": "Applies to valuation of intangible assets including marketing, customer, artistic, contract-based and technology-related intangibles using market, income and cost approaches."
+    },
+    {
+      "number": 303,
+      "title": "Financial Instruments",
+      "intro": "Applies to valuation of financial instruments including equity, debt, derivatives and compound instruments for transactional pricing and financial reporting."
+    }
+  ]
+}

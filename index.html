@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self';" />
+  <title>CA CloudDesk — Ask ACT</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="loading" class="loading-screen">
+    <p>Loading acts…</p>
+  </div>
+
+  <div id="app-ready" class="app" style="display:none">
+    <!-- LEFT: All Acts -->
+    <aside class="sidebar act-sidebar">
+      <div class="sidebar-body">
+        <div class="sidebar-logo">
+          <div class="logo-brand" tabindex="0" role="button" aria-label="CA Cloud Desk">
+            <div class="logo-icon">
+              <img src="images/logo-ca-clouddesk.png" alt="" />
+            </div>
+            <span class="logo-text">CA Cloud Desk</span>
+          </div>
+        </div>
+
+        <div id="sidebar-acts-panel" class="sidebar-acts-panel">
+          <div class="sidebar-search">
+            <input type="search" id="act-filter" placeholder="Search all acts…" autocomplete="off" />
+            <button type="button" id="act-filter-refresh" class="sidebar-search-refresh" aria-label="Refresh page" title="Refresh page">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M1 4v6h6"/>
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+              </svg>
+            </button>
+          </div>
+          <nav id="act-nav" class="act-nav" aria-label="All acts"></nav>
+        </div>
+
+        <div id="sidebar-forms-panel" class="sidebar-forms-panel" hidden>
+          <p id="sidebar-forms-context" class="sidebar-forms-context visually-hidden"></p>
+          <ul id="sidebar-forms-list" class="sidebar-forms-list" aria-label="Official forms"></ul>
+        </div>
+
+        <div id="sidebar-chat-history-panel" class="sidebar-chat-history-panel" hidden>
+          <p class="sidebar-chat-history-title">Chat history <span class="sidebar-chat-history-hint">90 days</span></p>
+          <ul id="sidebar-chat-history-list" class="sidebar-chat-history-list"></ul>
+        </div>
+      </div>
+
+      <footer class="sidebar-footer" aria-label="Sidebar actions">
+        <button type="button" id="sidebar-theme" class="sidebar-footer-icon" aria-label="Toggle theme" title="Theme">
+          <svg class="sidebar-theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="sidebar-theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+        <button type="button" id="sidebar-forms" class="sidebar-footer-icon" aria-label="Official forms" title="Official forms">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <path d="M14 2v6h6"/>
+            <path d="M16 13H8"/>
+            <path d="M16 17H8"/>
+            <path d="M10 9H8"/>
+          </svg>
+        </button>
+        <button type="button" id="sidebar-acts" class="sidebar-footer-icon is-active" aria-label="All acts" title="All acts">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 6h13"/>
+            <path d="M8 12h13"/>
+            <path d="M8 18h13"/>
+            <path d="M3 6h.01"/>
+            <path d="M3 12h.01"/>
+            <path d="M3 18h.01"/>
+          </svg>
+        </button>
+        <button type="button" id="sidebar-chat-history" class="sidebar-footer-icon" aria-label="Chat history" title="Chat history (90 days)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 2"/>
+          </svg>
+        </button>
+      </footer>
+    </aside>
+
+    <!-- CENTER: Chapters (small panel — opens on act click) -->
+    <aside class="chapter-panel" id="chapter-panel" aria-label="Chapters and sections" hidden>
+      <div class="chapter-panel-topline" aria-hidden="true"></div>
+      <div class="chapter-panel-body">
+        <div class="chapter-panel-header">
+          <h2 id="chapter-panel-title" class="chapter-panel-title">Select an act</h2>
+          <p id="chapter-panel-meta" class="chapter-panel-meta">Choose an act from the left</p>
+        </div>
+        <div class="chapter-panel-search">
+          <input type="search" id="chapter-filter" placeholder="Filter chapters…" autocomplete="off" aria-controls="chapter-search-results" />
+          <div id="chapter-search-results" class="chapter-search-results" hidden></div>
+        </div>
+        <nav id="chapter-nav" class="chapter-nav" aria-label="Chapters"></nav>
+      </div>
+    </aside>
+
+    <!-- RIGHT: Search + Content (largest panel) -->
+    <main class="content-panel">
+      <div class="main-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+
+      <header class="main-header">
+        <button id="export-btn" class="export-btn" type="button" aria-label="Export">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+        </button>
+      </header>
+
+      <div class="main-body">
+        <div id="view-home" class="view-home">
+          <h1 class="greeting">Search any section instantly.</h1>
+
+          <div class="panel-search-wrap">
+            <form id="panel-search-form" class="panel-search-bar" aria-label="Search sections">
+              <input id="panel-search" type="text" placeholder="Search all acts…" autocomplete="off" />
+              <button class="panel-search-send" type="submit" aria-label="Search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19V5M12 5l-7 7M12 5l7 7"/>
+                </svg>
+              </button>
+            </form>
+            <div id="panel-search-results" class="panel-search-results" hidden></div>
+            <p id="panel-search-scope" class="panel-search-scope" hidden></p>
+          </div>
+        </div>
+
+        <div id="view-section" class="view-section" style="display:none">
+          <p id="section-act-label" class="section-act-label"></p>
+          <h2 id="section-heading" class="section-heading"></h2>
+
+          <nav id="section-nav" class="section-nav" aria-label="Related sections">
+            <div class="section-nav-toolbar">
+              <div class="section-nav-related-wrap">
+                <button id="section-related-btn" class="section-nav-card section-nav-related" type="button" disabled>
+                  <span class="section-nav-label">Related</span>
+                  <span class="section-nav-title section-nav-related-title"></span>
+                </button>
+                <div id="section-related-panel" class="section-related-panel" hidden></div>
+              </div>
+              <div class="section-nav-top-tools">
+                <button type="button" id="copy-section-btn" class="section-action-btn js-copy-section" aria-label="Copy section">
+                  <span class="section-action-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="9" y="9" width="13" height="13" rx="2"/>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                    </svg>
+                  </span>
+                </button>
+                <button type="button" id="export-section-btn" class="section-action-btn js-export-section" aria-label="Export section">
+                  <span class="section-action-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 3v12"/>
+                      <path d="M8 7l4-4 4 4"/>
+                      <path d="M4 21h16"/>
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </nav>
+
+          <div id="section-body" class="section-body"></div>
+          <div id="section-explanation" class="section-explanation" style="display:none">
+            <h3>Explanation</h3>
+            <p class="explanation-text"></p>
+          </div>
+
+          <div class="section-actions" aria-label="Section actions">
+            <div class="section-actions-tools">
+              <button type="button" class="section-action-btn js-copy-section" aria-label="Copy section">
+                <span class="section-action-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                </span>
+              </button>
+              <button type="button" class="section-action-btn js-export-section" aria-label="Export section">
+                <span class="section-action-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3v12"/>
+                    <path d="M8 7l4-4 4 4"/>
+                    <path d="M4 21h16"/>
+                  </svg>
+                </span>
+              </button>
+              <a id="section-source-link" class="section-source-icon" href="#" target="_blank" rel="noopener noreferrer" hidden aria-label="Act source" title="View official act source">
+                <span class="section-action-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="section-actions-pages" aria-label="Section navigation">
+              <button id="section-prev" class="section-page-btn section-page-prev" type="button" disabled aria-label="Previous section">
+                <span class="section-page-arrow" aria-hidden="true">←</span>
+                <span class="section-page-text">
+                  <span class="section-nav-title"></span>
+                </span>
+              </button>
+              <button id="section-next" class="section-page-btn section-page-next" type="button" disabled aria-label="Next section">
+                <span class="section-page-text">
+                  <span class="section-nav-title"></span>
+                </span>
+                <span class="section-page-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="view-chat" class="view-chat" style="display:none">
+          <div id="chat-messages" class="chat-messages"></div>
+        </div>
+
+        <div id="view-compare" class="view-compare" style="display:none">
+          <header class="compare-header">
+            <p class="compare-eyebrow">Income Tax</p>
+            <h1 class="compare-title">Act 1961 vs Bill 2025</h1>
+            <p id="compare-meta" class="compare-meta">Side-by-side section mapping (CBDT comparison chart)</p>
+          </header>
+
+          <div class="compare-toolbar">
+            <div class="compare-toolbar-search">
+              <input type="search" id="compare-jump" placeholder="Jump to section — e.g. 80C or 123" autocomplete="off" aria-label="Jump to section" />
+            </div>
+            <div class="compare-toolbar-nav" aria-label="Compare navigation">
+              <button type="button" id="compare-prev" class="compare-nav-btn" aria-label="Previous section (1961)">← Prev</button>
+              <button type="button" id="compare-next" class="compare-nav-btn" aria-label="Next section (1961)">Next →</button>
+            </div>
+          </div>
+
+          <div class="compare-columns">
+            <article class="compare-col compare-col-1961" aria-label="Income Tax Act 1961">
+              <div class="compare-col-header">
+                <h2 class="compare-col-title">Income Tax Act 1961</h2>
+                <label class="compare-select-wrap">
+                  <span class="visually-hidden">Section in Act 1961</span>
+                  <select id="compare-select-1961" class="compare-select"></select>
+                </label>
+              </div>
+              <h3 id="compare-heading-1961" class="compare-section-heading"></h3>
+              <div id="compare-body-1961" class="compare-section-body"></div>
+              <div id="compare-explanation-1961" class="compare-explanation" hidden>
+                <h4>Explanation</h4>
+                <p class="compare-explanation-text"></p>
+              </div>
+            </article>
+
+            <article class="compare-col compare-col-2025" aria-label="Income Tax Bill 2025">
+              <div class="compare-col-header">
+                <h2 class="compare-col-title">Income Tax Bill 2025</h2>
+                <label class="compare-select-wrap">
+                  <span class="visually-hidden">Section in Bill 2025</span>
+                  <select id="compare-select-2025" class="compare-select"></select>
+                </label>
+              </div>
+              <h3 id="compare-heading-2025" class="compare-section-heading"></h3>
+              <div id="compare-body-2025" class="compare-section-body"></div>
+              <div id="compare-explanation-2025" class="compare-explanation" hidden>
+                <h4>Explanation</h4>
+                <p class="compare-explanation-text"></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <footer class="ask-footer">
+        <form id="ask-form" class="input-bar">
+          <button class="plus-btn" type="button" aria-label="New chat" id="new-chat-btn">+</button>
+          <input id="ask-input" type="text" placeholder="Ask ACT — e.g. Section 9 GST reverse charge" autocomplete="off" />
+          <button class="send-btn" type="submit" aria-label="Send">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+          </button>
+        </form>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    (function initTheme() {
+      const saved = localStorage.getItem("theme") || "dark";
+      document.documentElement.setAttribute("data-theme", saved);
+    })();
+  </script>
+  <script src="vendor/jspdf.umd.min.js"></script>
+  <script src="app.js"></script>
+  <script>
+    (function initThemeToggle() {
+      function applyTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        localStorage.setItem("theme", theme);
+      }
+      window.toggleAppTheme = function () {
+        const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        applyTheme(next);
+      };
+      applyTheme(document.documentElement.getAttribute("data-theme") || "dark");
+    })();
+
+    document.getElementById("new-chat-btn")?.addEventListener("click", () => {
+      if (typeof startNewChat === "function") startNewChat();
+    });
+  </script>
+</body>
+</html>

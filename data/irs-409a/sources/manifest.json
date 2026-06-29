@@ -1,0 +1,51 @@
+[
+  {
+    "id": "409A",
+    "title": "IRC Section 409A - Nonqualified deferred compensation plans",
+    "url": "https://www.law.cornell.edu/uscode/text/26/409A",
+    "file": "sources/409A.txt",
+    "chars": 24358
+  },
+  {
+    "id": "1.409A-1",
+    "title": "Definitions and covered plans",
+    "url": "https://www.law.cornell.edu/cfr/text/26/1.409A-1",
+    "file": "sources/1-409A-1.txt",
+    "chars": 179635
+  },
+  {
+    "id": "1.409A-2",
+    "title": "Deferral elections and transfers",
+    "url": "https://www.law.cornell.edu/cfr/text/26/1.409A-2",
+    "file": "sources/1-409A-2.txt",
+    "chars": 70762
+  },
+  {
+    "id": "1.409A-3",
+    "title": "Permitted payments",
+    "url": "https://www.law.cornell.edu/cfr/text/26/1.409A-3",
+    "file": "sources/1-409A-3.txt",
+    "chars": 97458
+  },
+  {
+    "id": "1.409A-4",
+    "title": "Prohibited distributions and acceleration",
+    "url": "https://www.law.cornell.edu/cfr/text/26/1.409A-4",
+    "file": "sources/1-409A-4.txt",
+    "chars": 118
+  },
+  {
+    "id": "1.409A-5",
+    "title": "Special rules and exemptions",
+    "url": "https://www.law.cornell.edu/cfr/text/26/1.409A-5",
+    "file": "sources/1-409A-5.txt",
+    "chars": 118
+  },
+  {
+    "id": "1.409A-6",
+    "title": "Exclusions from coverage",
+    "url": "https://www.law.cornell.edu/cfr/text/26/1.409A-6",
+    "file": "sources/1-409A-6.txt",
+    "chars": 19646
+  }
+]

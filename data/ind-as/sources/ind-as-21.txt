@@ -1,0 +1,657 @@
+THE EFFECTS OF CHANGES IN FOREIGN EXCHANGE RATES
+
+ CONTENTS
+
+ from paragraph
+
+ OBJECTIVE
+ 1
+
+ SCOPE
+ 3
+
+ DEFINITIONS
+ 8
+
+ Elaboration on the definitions
+ 9
+
+ SUMMARY OF THE APPROACH REQUIRED BY THIS STANDARD
+ 17
+
+ ESTIMATING THE SPOT EXCHANGE RATE WHEN A CURRENCY IS NOT EXCHANGEABLE (PARAGRAPHS A11-A17)
+ 19A
+
+ REPORTING FOREIGN CURRENCY TRANSACTIONS IN THE FUNCTIONAL CURRENCY
+ 20
+
+ Initial recognition
+ 20
+
+ Reporting at the ends of subsequent reporting periods
+ 23
+
+ Recognition of exchange differences
+ 27
+
+ Change in functional currency
+ 35
+
+ USE OF A PRESENTATION CURRENCY OTHER THAN THE FUNCTIONAL CURRENCY
+ 38
+
+ Translation to the presentation currency
+ 38
+
+ Translation of a foreign operation
+ 44
+
+ Disposal or partial disposal of a foreign operation
+ 48
+
+ TAX EFFECTS OF ALL EXCHANGE DIFFERENCES
+ 50
+
+ DISCLOSURE
+ 51
+
+ EFFECTIVE DATE AND TRANSITION
+ 58
+
+ APPENDICES
+
+ Appendix A- Application guidance
+
+ Appendix B- Foreign Currency Transactions and Advance Consideration
+
+ Appendix C- References to matters contained in other Indian Accounting Standards
+
+ Appendix 1- Comparison with IAS 21, The Effects of Changes in Foreign Exchange Rates and IFRIC 22
+
+ Footnotes
+
+Indian Accounting Standard (Ind AS) 21
+
+The Effects of Changes in Foreign Exchange Rates#
+
+(This Indian Accounting Standard includes paragraphs set in bold type and plain type, which have equal authority. Paragraphs in bold type indicate the main principles.)
+
+Objective
+
+ 1 An entity may carry on foreign activities in two ways. It may have transactions in foreign currencies or it may have foreign operations. In addition, an entity may present its financial statements in a foreign currency. The objective of this Standard is to prescribe how to include foreign currency transactions and foreign operations in the financial statements of an entity and how to translate financial statements into a presentation currency.
+
+ 2 The principal issues are which exchange rate(s) to use and how to report the effects of changes in exchange rates in the financial statements.
+
+Scope
+
+ 3 This Standard shall be applied:
+
+ (a) in accounting for transactions and balances in foreign currencies, except for those derivative transactions and balances that are within the scope of Ind AS 109, Financial Instruments;
+
+ (b) in translating the results and financial position of foreign operations that are included in the financial statements of the entity by consolidation or the equity method; and
+
+ (c) in translating an entity&rsquo;s results and financial position into a presentation currency.
+
+ 4 Ind AS 109 applies to many foreign currency derivatives and, accordingly, these are excluded from the scope of this Standard. However, those foreign currency derivatives that are not within the scope of Ind AS 109 (eg some foreign currency derivatives that are embedded in other contracts) are within the scope of this Standard. In addition, this Standard applies when an entity translates amounts relating to derivatives from its functional currency to its presentation currency.
+
+ 5 This Standard does not apply to hedge accounting for foreign currency items, including the hedging of a net investment in a foreign operation. Ind AS 109 applies to hedge accounting.
+
+ 6 This Standard applies to the presentation of an entity&rsquo;s financial statements in a foreign currency and sets out requirements for the resulting financial statements to be described as complying with Indian Accounting Standards (Ind ASs). For translations of financial information into a foreign currency that do not meet these requirements, this Standard specifies information to be disclosed.
+
+ 7 This Standard does not apply to the presentation in a statement of cash flows of the cash flows arising from transactions in a foreign currency, or to the translation of cash flows of a foreign operation (see Ind AS 7, Statement of Cash Flows).
+
+7AA This Standard does not also apply to long-term foreign currency monetary items for which an entity has opted for the exemption given in paragraph D13AA of Appendix D to Ind AS 101. Such an entity may continue to apply the accounting policy so opted for such long-term foreign currency monetary items.
+
+Definitions
+
+ 8 The following terms are used in this Standard with the meanings specified:
+
+Closing rate is the spot exchange rate at the end of the reporting period.
+
+1 A currency is exchangeable into another currency when an entity is able to obtain the other currency within a time frame that allows for a normal administrative delay and through a market or exchange mechanism in which an exchange transaction would create enforceable rights and obligations.
+
+Exchange difference is the difference resulting from translating a given number of units of one currency into another currency at different exchange rates.
+
+Exchange rate is the ratio of exchange for two currencies.
+
+Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. (See Ind AS 13, Fair Value Measurement.).
+
+Foreign currency is a currency other than the functional currency of the entity.
+
+Foreign operation is an entity that is a subsidiary, associate, joint arrangement or branch of a reporting entity, the activities of which are based or conducted in a country or currency other than those of the reporting entity.
+
+Functional currency is the currency of the primary economic environment in which the entity operates.
+
+A group is a parent and all its subsidiaries.
+
+Monetary items are units of currency held and assets and liabilities to be received or paid in a fixed or determinable number of units of currency.
+
+Net investment in a foreign operation is the amount of the reporting entity&rsquo;s interest in the net assets of that operation.
+
+Presentation currency is the currency in which the financial statements are presented.
+
+Spot exchange rate is the exchange rate for immediate delivery.
+
+Elaboration on the definitions
+
+Exchangeable (paragraphs A2-A10)
+
+ 8A An entity assesses whether a currency is exchangeable into another currency:
+
+ (a) at a measurement date; and
+
+ (b) for a specified purpose.
+
+ 8B If an entity is able to obtain no more than an insignificant amount of the other currency at the measurement date for the specified purpose, the currency is not exchangeable into the other currency.
+
+Functional currency
+
+ 9 The primary economic environment in which an entity operates is normally the one in which it primarily generates and expends cash. An entity considers the following factors in determining its functional currency:
+
+ (a) the currency:
+
+ (i) that mainly influences sales prices for goods and services (this will often be the currency in which sales prices for its goods and services are denominated and settled); and
+
+ (ii) of the country whose competitive forces and regulations mainly determine the sales prices of its goods and services.
+
+ (b) the currency that mainly influences labour, material and other costs of providing goods or services (this will often be the currency in which such costs are denominated and settled).
+
+ 10 The following factors may also provide evidence of an entity&rsquo;s functional currency:
+
+ (a) the currency in which funds from financing activities (ie issuing debt and equity instruments) are generated.
+
+ (b) the currency in which receipts from operating activities are usually retained.
+
+ 11 The following additional factors are considered in determining the functional currency of a foreign operation, and whether its functional currency is the same as that of the reporting entity (the reporting entity, in this context, being the entity that has the foreign operation as its subsidiary, branch, associate or joint arrangement):
+
+ (a) whether the activities of the foreign operation are carried out as an extension of the reporting entity, rather than being carried out with a significant degree of autonomy. An example of the former is when the foreign operation only sells goods imported from the reporting entity and remits the proceeds to it. An example of the latter is when the operation accumulates cash and other monetary items, incurs expenses, generates income and arranges borrowings, all substantially in its local currency.
+
+ (b) whether transactions with the reporting entity are a high or a low proportion of the foreign operation&rsquo;s activities
+
+ (c) whether cash flows from the activities of the foreign operation directly affect the cash flows of the reporting entity and are readily available for remittance to it.
+
+ (d) whether cash flows from the activities of the foreign operation are sufficient to service existing and normally expected debt obligations without funds being made available by the reporting entity.
+
+ 12 When the above indicators are mixed and the functional currency is not obvious, management uses its judgement to determine the functional currency that most faithfully represents the economic effects of the underlying transactions, events and conditions. As part of this approach, management gives priority to the primary indicators in paragraph 9 before considering the indicators in paragraphs 10 and 11, which are designed to provide additional supporting evidence to determine an entity&rsquo;s functional currency.
+
+ 13 An entity&rsquo;s functional currency reflects the underlying transactions, events and conditions that are relevant to it. Accordingly, once determined, the functional currency is not changed unless there is a change in those underlying transactions, events and conditions.
+
+ 14 If the functional currency is the currency of a hyperinflationary economy, the entity&rsquo;s financial statements are restated in accordance with Ind AS 29, Financial Reporting in Hyperinflationary Economies. An entity cannot avoid restatement in accordance with Ind AS 29 by, for example, adopting as its functional currency a currency other than the functional currency determined in accordance with this Standard (such as the functional currency of its parent).
+
+Net investment in a foreign operation
+
+ 15 An entity may have a monetary item that is receivable from or payable to a foreign operation. An item for which settlement is neither planned nor likely to occur in the foreseeable future is, in substance, a part of the entity&rsquo;s net investment in that foreign operation, and is accounted for in accordance with paragraphs 32 and 33. Such monetary items may include long-term receivables or loans. They do not include trade receivables or trade payables.
+
+ 15A The entity that has a monetary item receivable from or payable to a foreign operation described in paragraph 15 may be any subsidiary of the group. For example, an entity has two subsidiaries, A and B. Subsidiary B is a foreign operation. Subsidiary A grants a loan to Subsidiary B. Subsidiary A&rsquo;s loan receivable from Subsidiary B would be part of the entity&rsquo;s net investment in Subsidiary B if settlement of the loan is neither planned nor likely to occur in the foreseeable future. This would also be true if Subsidiary A were itself a foreign operation.
+
+Monetary items
+
+16 3The essential feature of a monetary item is a right to receive (or an obligation to deliver) a fixed or determinable number of units of currency. Examples include: pensions and other employee benefits to be paid in cash; provisions that are to be settled in cash; lease liabilities; and cash dividends that are recognised as a liability. Similarly, a contract to receive (or deliver) a variable number of the entity&rsquo;s own equity instruments or a variable amount of assets in which the fair value to be received (or delivered) equals a fixed or determinable number of units of currency is a monetary item. Conversely, the essential feature of a non-monetary item is the absence of a right to receive (or an obligation to deliver) a fixed or determinable number of units of currency. Examples include: amounts prepaid for goods and services; goodwill; intangible assets; inventories; property, plant and equipment; right-of-use assets and provisions that are to be settled by the delivery of a non-monetary asset.
+
+Summary of the approach required by this Standard
+
+ 17 In preparing financial statements, each entity-whether a stand-alone entity, an entity with foreign operations (such as a parent) or a foreign operation (such as a subsidiary or branch)-determines its functional currency in accordance with paragraphs 9-14. The entity translates foreign currency items into its functional currency and reports the effects of such translation in accordance with paragraphs 20-37 and 50.
+
+ 18 Many reporting entities comprise a number of individual entities (eg a group is made up of a parent and one or more subsidiaries). Various types of entities, whether members of a group or otherwise, may have investments in associates or joint arrangements. They may also have branches. It is necessary for the results and financial position of each individual entity included in the reporting entity to be translated into the currency in which the reporting entity presents its financial statements. This Standard permits the presentation currency of a reporting entity to be any currency (or currencies). The results and financial position of any individual entity within the reporting entity whose functional currency differs from the presentation currency are translated in accordance with paragraphs 38-50.
+
+ 19 This Standard also permits a stand-alone entity preparing financial statements or an entity preparing separate financial statements in accordance with Ind AS 27, Separate Financial Statements, to present its financial statements in any currency (or currencies). If the entity&rsquo;s presentation currency differs from its functional currency, its results and financial position are also translated into the presentation currency in accordance with paragraphs 38-50.
+
+4Estimating the spot exchange rate when a currency is not exchangeable (paragraphs A11-A17)
+
+ 19A An entity shall estimate the spot exchange rate at a measurement date when a currency is not exchangeable into another currency (as described in paragraphs 8, 8A-8B and A2-A10) at that date. An entity&rsquo;s objective in estimating the spot exchange rate is to reflect the rate at which an orderly exchange transaction would take place at the measurement date between market participants under prevailing economic conditions.
+
+Reporting foreign currency transactions in the functional currency
+
+Initial recognition
+
+ 20 A foreign currency transaction is a transaction that is denominated or requires settlement in a foreign currency, including transactions arising when an entity:
+
+ (a) buys or sells goods or services whose price is denominated in a foreign currency;
+
+ (b) borrows or lends funds when the amounts payable or receivable are denominated in a foreign currency; or
+
+ (c) otherwise acquires or disposes of assets, or incurs or settles liabilities, denominated in a foreign currency.
+
+ 21 A foreign currency transaction shall be recorded, on initial recognition in the functional currency, by applying to the foreign currency amount the spot exchange rate between the functional currency and the foreign currency at the date of the transaction.
+
+ 22 The date of a transaction is the date on which the transaction first qualifies for recognition in accordance with Ind ASs. For practical reasons, a rate that approximates the actual rate at the date of the transaction is often used, for example, an average rate for a week or a month might be used for all transactions in each foreign currency occurring during that period. However, if exchange rates fluctuate significantly, the use of the average rate for a period is inappropriate.
+
+Reporting at the ends of subsequent reporting periods
+
+ 23 At the end of each reporting period:
+
+ (a) foreign currency monetary items shall be translated using the closing rate;
+
+ (b) non-monetary items that are measured in terms of historical cost in a foreign currency shall be translated using the exchange rate at the date of the transaction; and
+
+ (c) non-monetary items that are measured at fair value in a foreign currency shall be translated using the exchange rates at the date when the fair value was measured.
+
+ 24 The carrying amount of an item is determined in conjunction with other relevant Standards. For example, property, plant and equipment may be measured in terms of fair value or historical cost in accordance with Ind AS 16, Property, Plant and Equipment. Whether the carrying amount is determined on the basis of historical cost or on the basis of fair value, if the amount is determined in a foreign currency it is then translated into the functional currency in accordance with this Standard.
+
+ 25 The carrying amount of some items is determined by comparing two or more amounts. For example, the carrying amount of inventories is the lower of cost and net realisable value in accordance with Ind AS 2, Inventories. Similarly, in accordance with Ind AS 36, Impairment of Assets, the carrying amount of an asset for which there is an indication of impairment is the lower of its carrying amount before considering possible impairment losses and its recoverable amount. When such an asset is non-monetary and is measured in a foreign currency, the carrying amount is determined by comparing:
+
+ (a) the cost or carrying amount, as appropriate, translated at the exchange rate at the date when that amount was determined (ie the rate at the date of the transaction for an item measured in terms of historical cost); and
+
+ (b) the net realisable value or recoverable amount, as appropriate, translated at the exchange rate at the date when that value was determined (eg the closing rate at the end of the reporting period).
+
+The effect of this comparison may be that an impairment loss is recognised in the functional currency but would not be recognised in the foreign currency, or vice versa.
+
+ 26 5When several exchange rates are available, the rate used is that at which the future cash flows represented by the transaction or balance could have been settled if those cash flows had occurred at the measurement date.
+
+Recognition of exchange differences
+
+ 27 As noted in paragraph 3 (a) and 5, Ind AS 109 applies to hedge accounting for foreign currency items. The application of hedge accounting requires an entity to account for some exchange differences differently from the treatment of exchange differences required by this Standard. For example, Ind AS 109 requires that exchange differences on monetary items that qualify as hedging instruments in a cash flow hedge are recognised initially in other comprehensive income to the extent that the hedge is effective.
+
+ 28 Exchange differences arising on the settlement of monetary items or on translating monetary items at rates different from those at which they were translated on initial recognition during the period or in previous financial statements shall be recognised in profit or loss in the period in which they arise, except as described in paragraph 32.
+
+ 29 When monetary items arise from a foreign currency transaction and there is a change in the exchange rate between the transaction date and the date of settlement, an exchange difference results. When the transaction is settled within the same accounting period as that in which it occurred, all the exchange difference is recognised in that period. However, when the transaction is settled in a subsequent accounting period, the exchange difference recognised in each period up to the date of settlement is determined by the change in exchange rates during each period.
+
+ 30 When a gain or loss on a non-monetary item is recognised in other comprehensive income, any exchange component of that gain or loss shall be recognised in other comprehensive income. Conversely, when a gain or loss on a non-monetary item is recognised in profit or loss, any exchange component of that gain or loss shall be recognised in profit or loss.
+
+ 31 Other Ind ASs require some gains and losses to be recognised in other comprehensive income. For example, Ind AS 16 requires some gains and losses arising on a revaluation of property, plant and equipment to be recognised in other comprehensive income. When such an asset is measured in a foreign currency, paragraph 23(c) of this Standard requires the revalued amount to be translated using the rate at the date the value is determined, resulting in an exchange difference that is also recognised in other comprehensive income.
+
+ 32 Exchange differences arising on a monetary item that forms part of a reporting entity&rsquo;s net investment in a foreign operation (see paragraph 15) shall be recognised in profit or loss in the separate financial statements of the reporting entity or the individual financial statements of the foreign operation, as appropriate. In the financial statements that include the foreign operation and the reporting entity (eg consolidated financial statements when the foreign operation is a subsidiary), such exchange differences shall be recognised initially in other comprehensive income and reclassified from equity to profit or loss on disposal of the net investment in accordance with paragraph 48.
+
+ 33 When a monetary item forms part of a reporting entity&rsquo;s net investment in a foreign operation and is denominated in the functional currency of the reporting entity, an exchange difference arises in the foreign operation&rsquo;s individual financial statements in accordance with paragraph 28. If such an item is denominated in the functional currency of the foreign operation, an exchange difference arises in the reporting entity&rsquo;s separate financial statements in accordance with paragraph 28. If such an item is denominated in a currency other than the functional currency of either the reporting entity or the foreign operation, an exchange difference arises in the reporting entity&rsquo;s separate financial statements and in the foreign operation&rsquo;s individual financial statements in accordance with paragraph 28. Such exchange differences are recognised in other comprehensive income in the financial statements that include the foreign operation and the reporting entity (ie financial statements in which the foreign operation is consolidated or accounted for using the equity method).
+
+ 34 When an entity keeps its books and records in a currency other than its functional currency, at the time the entity prepares its financial statements all amounts are translated into the functional currency in accordance with paragraphs 20-26. This produces the same amounts in the functional currency as would have occurred had the items been recorded initially in the functional currency. For example, monetary items are translated into the functional currency using the closing rate, and non-monetary items that are measured on a historical cost basis are translated using the exchange rate at the date of the transaction that resulted in their recognition.
+
+Change in functional currency
+
+ 35 When there is a change in an entity&rsquo;s functional currency, the entity shall apply the translation procedures applicable to the new functional currency prospectively from the date of the change.
+
+ 36 As noted in paragraph 13, the functional currency of an entity reflects the underlying transactions, events and conditions that are relevant to the entity. Accordingly, once the functional currency is determined, it can be changed only if there is a change to those underlying transactions, events and conditions. For example, a change in the currency that mainly influences the sales prices of goods and services may lead to a change in an entity&rsquo;s functional currency.
+
+ 37 The effect of a change in functional currency is accounted for prospectively. In other words, an entity translates all items into the new functional currency using the exchange rate at the date of the change. The resulting translated amounts for non-monetary items are treated as their historical cost. Exchange differences arising from the translation of a foreign operation previously recognised in other comprehensive income in accordance with paragraphs 32 and 39(c) are not reclassified from equity to profit or loss until the disposal of the operation.
+
+Use of a presentation currency other than the functional currency
+
+Translation to the presentation currency
+
+ 38 An entity may present its financial statements in any currency (or currencies). If the presentation currency differs from the entity&rsquo;s functional currency, it translates its results and financial position into the presentation currency. For example, when a group contains individual entities with different functional currencies, the results and financial position of each entity are expressed in a common currency so that consolidated financial statements may be presented.
+
+ 39 The results and financial position of an entity whose functional currency is not the currency of a hyperinflationary economy shall be translated into a different presentation currency using the following procedures:
+
+ (a) assets and liabilities for each balance sheet presented (ie including comparatives) shall be translated at the closing rate at the date of that balance sheet;
+
+ (b) income and expenses for each statement of profit and loss presented (ie including comparatives) shall be translated at exchange rates at the dates of the transactions; and
+
+ (c) all resulting exchange differences shall be recognised in other comprehensive income.
+
+ 40 For practical reasons, a rate that approximates the exchange rates at the dates of the transactions, for example an average rate for the period, is often used to translate income and expense items. However, if exchange rates fluctuate significantly, the use of the average rate for a period is inappropriate.
+
+ 41 The exchange differences referred to in paragraph 39(c) result from:
+
+ (a) translating income and expenses at the exchange rates at the dates of the transactions and assets and liabilities at the closing rate.
+
+ (b) translating the opening net assets at a closing rate that differs from the previous closing rate.
+
+These exchange differences are not recognised in profit or loss because the changes in exchange rates have little or no direct effect on the present and future cash flows from operations. The cumulative amount of the exchange differences is presented in a separate component of equity until disposal of the foreign operation. When the exchange differences relate to a foreign operation that is consolidated but not wholly-owned, accumulated exchange differences arising from translation and attributable to non-controlling interests are allocated to, and recognised as part of, non-controlling interests in the consolidated balance sheet.
+
+ 42 The results and financial position of an entity whose functional currency is the currency of a hyperinflationary economy shall be translated into a different presentation currency using the following procedures:
+
+ (a) all amounts (ie assets, liabilities, equity items, income and expenses, including comparatives) shall be translated at the closing rate at the date of the most recent balance sheet, except that
+
+ (b) when amounts are translated into the currency of a non- hyperinflationary economy, comparative amounts shall be those that were presented as current year amounts in the relevant prior year financial statements (ie not adjusted for subsequent changes in the price level or subsequent changes in exchange rates).
+
+ 43 When an entity&rsquo;s functional currency is the currency of a hyperinflationary economy, the entity shall restate its financial statements in accordance with Ind AS 29 before applying the translation method set out in paragraph 42, except for comparative amounts that are translated into a currency of a non- hyperinflationary economy (see paragraph 42(b)). When the economy ceases to be hyperinflationary and the entity no longer restates its financial statements in accordance with Ind AS 29, it shall use as the historical costs for translation into the presentation currency the amounts restated to the price level at the date the entity ceased restating its financial statements.
+
+Translation of a foreign operation
+
+ 44 Paragraphs 45-47, in addition to paragraphs 38-43, apply when the results and financial position of a foreign operation are translated into a presentation currency so that the foreign operation can be included in the financial statements of the reporting entity by consolidation or the equity method.
+
+ 45 The incorporation of the results and financial position of a foreign operation with those of the reporting entity follows normal consolidation procedures, such as the elimination of intragroup balances and intragroup transactions of a subsidiary (see Ind AS 110, Consolidated Financial Statements). However, an intragroup monetary asset (or liability), whether short-term or long-term, cannot be eliminated against the corresponding intragroup liability (or asset) without showing the results of currency fluctuations in the consolidated financial statements. This is because the monetary item represents a commitment to convert one currency into another and exposes the reporting entity to a gain or loss through currency fluctuations. Accordingly, in the consolidated financial statements of the reporting entity, such an exchange difference is recognised in profit or loss or, if it arises from the circumstances described in paragraph 32, it is recognised in other comprehensive income and accumulated in a separate component of equity until the disposal of the foreign operation.
+
+ 46 When the financial statements of a foreign operation are as of a date different from that of the reporting entity, the foreign operation often prepares additional statements as of the same date as the reporting entity&rsquo;s financial statements. When this is not done, Ind AS 110 allows the use of a different date provided that the difference is no greater than three months and adjustments are made for the effects of any significant transactions or other events that occur between the different dates. In such a case, the assets and liabilities of the foreign operation are translated at the exchange rate at the end of the reporting period of the foreign operation. Adjustments are made for significant changes in exchange rates up to the end of the reporting period of the reporting entity in accordance with Ind AS 110. The same approach is used in applying the equity method to associates and joint ventures in accordance with Ind AS 28.
+
+ 47 Any goodwill arising on the acquisition of a foreign operation and any fair value adjustments to the carrying amounts of assets and liabilities arising on the acquisition of that foreign operation shall be treated as assets and liabilities of the foreign operation. Thus they shall be expressed in the functional currency of the foreign operation and shall be translated at the closing rate in accordance with paragraphs 39 and 42.
+
+Disposal or partial disposal of a foreign operation
+
+ 48 On the disposal of a foreign operation, the cumulative amount of the exchange differences relating to that foreign operation, recognised in other comprehensive income and accumulated in the separate component of equity, shall be reclassified from equity to profit or loss (as a reclassification adjustment) when the gain or loss on disposal is recognised (see Ind AS 1, Presentation of Financial Statements).
+
+48A In addition to the disposal of an entity&rsquo;s entire interest in a foreign operation, the following partial disposals are accounted for as disposals:
+
+ (a) when the partial disposal involves the loss of control of a subsidiary that includes a foreign operation, regardless of whether the entity retains a non-controlling interest in its former subsidiary after the partial disposal; and
+
+ (b) when the retained interest after the partial disposal of an interest in a joint arrangement or a partial disposal of an interest in an associate that includes a foreign operation is a financial asset that includes a foreign operation.
+
+48B On disposal of a subsidiary that includes a foreign operation, the cumulative amount of the exchange differences relating to that foreign operation that have been attributed to the non-controlling interests shall be derecognised, but shall not be reclassified to profit or loss.
+
+48C On the partial disposal of a subsidiary that includes a foreign operation, the entity shall re-attribute the proportionate share of the cumulative amount of the exchange differences recognised in other comprehensive income to the non-controlling interests in that foreign operation. In any other partial disposal of a foreign operation the entity shall reclassify to profit or loss only the proportionate share of the cumulative amount of the exchange differences recognised in other comprehensive income.
+
+48D A partial disposal of an entity&rsquo;s interest in a foreign operation is any reduction in an entity&rsquo;s ownership interest in a foreign operation, except those reductions in paragraph 48A that are accounted for as disposals.
+
+ 49 An entity may dispose or partially dispose of its interest in a foreign operation through sale, liquidation, repayment of share capital or abandonment of all, or part of, that entity. A write-down of the carrying amount of a foreign operation, either because of its own losses or because of an impairment recognised by the investor, does not constitute a partial disposal. Accordingly, no part of the foreign exchange gain or loss recognised in other comprehensive income is reclassified to profit or loss at the time of a write-down.
+
+Tax effects of all exchange differences
+
+ 50 Gains and losses on foreign currency transactions and exchange differences arising on translating the results and financial position of an entity (including a foreign operation) into a different currency may have tax effects. Ind AS 12, Income Taxes, applies to these tax effects.
+
+Disclosure
+
+ 51 In paragraphs 53 and 55-57 references to &lsquo;functional currency&rsquo; apply, in the case of a group, to the functional currency of the parent.
+
+ 52 An entity shall disclose:
+
+ (a) the amount of exchange differences recognised in profit or loss except for those arising on financial instruments measured at fair value through profit or loss in accordance with Ind AS 109; and
+
+ (b) net exchange differences recognised in other comprehensive income and accumulated in a separate component of equity, and a reconciliation of the amount of such exchange differences at the beginning and end of the period.
+
+ 53 When the presentation currency is different from the functional currency, that fact shall be stated, together with disclosure of the functional currency and the reason for using a different presentation currency.
+
+ 54 When there is a change in the functional currency of either the reporting entity or a significant foreign operation, that fact, the reason for the change in functional currency and the date of change in functional currency shall be disclosed.
+
+ 55 When an entity presents its financial statements in a currency that is different from its functional currency, it shall describe the financial statements as complying with Ind ASs only if they comply with all the requirements of each applicable Standard including the translation method set out in paragraphs 39 and 42.
+
+ 56 An entity sometimes presents its financial statements or other financial information in a currency that is not its functional currency without meeting the requirements of paragraph 55. For example, an entity may convert into another currency only selected items from its financial statements. Or, an entity whose functional currency is not the currency of a hyperinflationary economy may convert the financial statements into another currency by translating all items at the most recent closing rate. Such conversions are not in accordance with Ind ASs and the disclosures set out in paragraph 57 are required.
+
+ 57 When an entity displays its financial statements or other financial information in a currency that is different from either its functional currency or its presentation currency and the requirements of paragraph 55 are not met, it shall:
+
+ (a) clearly identify the information as supplementary information to distinguish it from the information that complies with Ind ASs;
+
+ (b) disclose the currency in which the supplementary information is displayed; and
+
+ (c) disclose the entity&rsquo;s functional currency and the method of translation used to determine the supplementary information.
+
+ 57A 7When an entity estimates a spot exchange rate because a currency is not exchangeable into another currency (see paragraph 19A), the entity shall disclose information that enables users of its financial statements to understand how the currency not being exchangeable into the other currency affects, or is expected to affect, the entity&rsquo;s financial performance, financial position and cash flows. To achieve this objective, an entity shall disclose information about:
+
+ (a) the nature and financial effects of the currency not being exchangeable into the other currency;
+
+ (b) the spot exchange rate(s) used;
+
+ (c) the estimation process; and
+
+ (d) the risks to which the entity is exposed because of the currency not being exchangeable into the other currency.
+
+ 57B Paragraphs A18-A20 specify how an entity applies paragraph 57A.
+
+8Effective date and transition
+
+ 58-60J Omitted*
+
+ 60K Ind AS 116 amended paragraph 16. An entity shall apply that amendment when it applies Ind AS 116.
+
+ 60L 10Lack of Exchangeability, amended paragraphs 8 and 26, and added paragraphs 8A-8B, 19A, 57A-57B and Appendix A. An entity shall apply those amendments for annual reporting periods beginning on or after 1 April 2025. The date of initial application is the beginning of the annual reporting period in which an entity first applies those amendments.
+
+60M In applying Lack of Exchangeability, an entity shall not restate comparative information.
+
+Instead:
+
+ (a) when the entity reports foreign currency transactions in its functional currency, and, at the date of initial application, concludes that its functional currency is not exchangeable into the foreign currency or, if applicable, concludes that the foreign currency is not exchangeable into its functional currency, the entity shall, at the date of initial application:
+
+ i. translate affected foreign currency monetary items, and non-monetary items measured at fair value in a foreign currency, using the estimated spot exchange rate at that date; and
+
+ ii. recognise any effect of initially applying the amendments as an adjustment to the opening balance of retained earnings.
+
+ (b) when the entity uses a presentation currency other than its functional currency, or translates the results and financial position of a foreign operation, and, at the date of initial application, concludes that its functional currency (or the foreign operation&rsquo;s functional currency) is not exchangeable into its presentation currency or, if applicable, concludes that its presentation currency is not exchangeable into its functional currency (or the foreign operation&rsquo;s functional currency), the entity shall, at the date of initial application:
+
+ i. translate affected assets and liabilities using the estimated spot exchange rate at that date;
+
+ ii. translate affected equity items using the estimated spot exchange rate at that date if the entity&rsquo;s functional currency is hyperinflationary; and
+
+ iii. recognise any effect of initially applying the amendments as an adjustment to the cumulative amount of translation differences-accumulated in a separate component of equity.
+
+11 Appendix A
+
+Application guidance
+
+This appendix is an integral part of the Standard.
+
+Exchangeability
+
+A1 The purpose of the following diagram is to help entities assess whether a currency is exchangeable and estimate the spot exchange rate when a currency is not exchangeable.
+
+Step I: Assessing whether a currency is exchangeable (paragraphs 8 and 8A-8B)
+
+ A2 Paragraphs A3-A10 set out application guidance to help an entity assess whether a currency is exchangeable into another currency. An entity might determine that a currency is not exchangeable into another currency, even though that other currency might be exchangeable in the other direction. For example, an entity might determine that currency PC is not exchangeable into currency LC, even though currency LC is exchangeable into currency PC.
+
+Time frame
+
+ A3 Paragraph 8 defines a spot exchange rate as the exchange rate for immediate delivery. However, an exchange transaction might not always complete instantaneously because of legal or regulatory requirements, or for practical reasons such as public holidays. A normal administrative delay in obtaining the other currency does not preclude a currency from being exchangeable into that other currency. What constitutes a normal administrative delay depends on facts and circumstances.
+
+Ability to obtain the other currency
+
+ A4 In assessing whether a currency is exchangeable into another currency, an entity shall consider its ability to obtain the other currency, rather than its intention or decision to do so. Subject to the other requirements in paragraphs A2-A10, a currency is exchangeable into another currency if an entity is able to obtain the other currency-either directly or indirectly-even if it intends or decides not to do so. For example, subject to the other requirements in paragraphs A2-A10, regardless of whether the entity intends or decides to obtain PC, currency LC is exchangeable into currency PC if an entity is able to either exchange LC for PC, or exchange LC for another currency (FC) and then exchange FC for PC.
+
+Markets or exchange mechanisms
+
+ A5 In assessing whether a currency is exchangeable into another currency, an entity shall consider only markets or exchange mechanisms in which a transaction to exchange the currency for the other currency would create enforceable rights and obligations. Enforceability is a matter of law. Whether an exchange transaction in a market or exchange mechanism would create enforceable rights and obligations depends on facts and circumstances.
+
+Purpose of obtaining the other currency
+
+ A6 Different exchange rates might be available for different uses of a currency. For example, a jurisdiction facing pressure on its balance of payments might wish to deter capital remittances (such as dividend payments) to other jurisdictions but encourage imports of specific goods from those jurisdictions. In such circumstances, the relevant authorities might:
+
+ (a) set a preferential exchange rate for imports of those goods and a &lsquo;penalty&rsquo; exchange rate for capital remittances to other jurisdictions, thus resulting in different exchange rates applying to different exchange transactions; or
+
+ (b) make the other currency available only to pay for imports of those goods and not for capital remittances to other jurisdictions.
+
+ A7 Accordingly, whether a currency is exchangeable into another currency could depend on the purpose for which the entity obtains (or hypothetically might need to obtain) the other currency. In assessing exchangeability:
+
+ (a) when an entity reports foreign currency transactions in its functional currency (see paragraphs 20- 37), the entity shall assume its purpose in obtaining the other currency is to realise or settle individual foreign currency transactions, assets or liabilities.
+
+ (b) when an entity uses a presentation currency other than its functional currency (see paragraphs 38- 43), the entity shall assume its purpose in obtaining the other currency is to realise or settle its net assets or net liabilities.
+
+ (c) when an entity translates the results and financial position of a foreign operation into the presentation currency (see paragraphs 44-47)L, the entity shall assume its purpose in obtaining the other currency is to realise or settle its net investment in the foreign operation.
+
+ A8 An entity's net assets or net investment in a foreign operation might be realised by, for example:
+
+ (a) the distribution of a financial return to the entity's owners;
+
+ (b) the receipt of a financial return from the entity's foreign operation; or
+
+ (c) the recovery of the investment by the entity or the entity's owners, such as through disposal of the investment.
+
+ A9 An entity shall assess whether a currency is exchangeable into another currency separately for each purpose specified in paragraph A7. For example, an entity shall assess exchangeability for the purpose of reporting foreign currency transactions in its functional currency (see paragraph A7(a)) separately from exchangeability for the purpose of translating the results and financial position of a foreign operation (see paragraph A7(c)).
+
+Ability to obtain only limited amounts of the other currency
+
+ A10 A currency is not exchangeable into another currency if, for a purpose specified in paragraph A7, an entity is able to obtain no more than an insignificant amount of the other currency. An entity shall assess the significance of the amount of the other currency it is able to obtain for a specified purpose by comparing that amount with the total amount of the other currency required for that purpose. For example, an entity with a functional currency of LC has liabilities denominated in currency FC. The entity assesses whether the total amount of FC it can obtain for the purpose of settling those liabilities is no more than an insignificant amount compared with the aggregated amount (the sum) of its liability balances denominated in FC.
+
+Step II: Estimating the spot exchange rate when a currency is not exchangeable (paragraph 19A)
+
+ A11 This Standard does not specify how an entity estimates the spot exchange rate to meet the objective in paragraph 19A. An entity can use an observable exchange rate without adjustment (see paragraphs A12-A16) or another estimation technique (see paragraph A17).
+
+Using an observable exchange rate without adjustment
+
+ A12 In estimating the spot exchange rate as required by paragraph 19A, an entity may use an observable exchange rate without adjustment if that observable exchange rate meets the objective in paragraph 19A. Examples of an observable exchange rate include:
+
+ (a) a spot exchange rate for a purpose other than that for which an entity assesses exchangeability (see paragraphs A13-A14); and
+
+ (b) the first exchange rate at which an entity is able to obtain the other currency for the specified purpose after exchangeability of the currency is restored (first subsequent exchange rate) (see paragraphs A15-A16).
+
+Using an observable exchange rate for another purpose
+
+ A13 A currency that is not exchangeable into another currency for one purpose might be exchangeable into that currency for another purpose. For example, an entity might be able to obtain a currency to import specific goods but not to pay dividends. In such situations, the entity might conclude that an observable exchange rate for another purpose meets the objective in paragraph 19A. If the rate meets the objective in paragraph 19A, an entity may use that rate as the estimated spot exchange rate.
+
+ A14 In assessing whether such an observable exchange rate meets the objective in paragraph 19A, an entity shall consider, among other factors:
+
+ (a) whether several observable exchange rates exist-the existence of more than one observable exchange rate might indicate that exchange rates are set to encourage, or deter, entities from obtaining the other currency for particular purposes. These observable exchange rates might include an &lsquo;incentive&rsquo; or &lsquo;penalty&rsquo; and therefore might not reflect the prevailing economic conditions.
+
+ (b) the purpose for which the currency is exchangeable-if an entity is able to obtain the other currency only for limited purposes (such as to import emergency supplies), the observable exchange rate might not reflect the prevailing economic conditions.
+
+ (c) the nature of the exchange rate-a free-floating observable exchange rate is more likely to reflect the prevailing economic conditions than an exchange rate set through regular interventions by the relevant authorities.
+
+ (d) the frequency with which exchange rates are updated-an observable exchange rate unchanged over time is less likely to reflect the prevailing economic conditions than an observable exchange rate that is updated on a daily basis (or even more frequently).
+
+Using the first subsequent exchange rate
+
+ A15 A currency that is not exchangeable into another currency at the measurement date for a specified purpose might subsequently become exchangeable into that currency for that purpose. In such situations, an entity might conclude that the first subsequent exchange rate meets the objective in paragraph 19A. If the rate meets the objective in paragraph 19A, an entity may use that rate as the estimated spot exchange rate.
+
+ A16 In assessing whether the first subsequent exchange rate meets the objective in paragraph 19A, an entity shall consider, among other factors:
+
+ (a) the time between the measurement date and the date at which exchangeability is restored-the shorter this period, the more likely the first subsequent exchange rate will reflect the prevailing economic conditions.
+
+ (b) inflation rates-when an economy is subject to high inflation, including when an economy is hyperinflationary (as specified in Ind AS 29, Financial Reporting in Hyperinflationary Economies), prices often change quickly, perhaps several times a day. Accordingly, the first subsequent exchange rate for a currency of such an economy might not reflect the prevailing economic conditions.
+
+Using another estimation technique
+
+ A17 An entity using another estimation technique may use any observable exchange rate- including rates from exchange transactions in markets or exchange mechanisms that do not create enforceable rights and obligations-and adjust that rate, as necessary, to meet the objective in paragraph 19A.
+
+Disclosure when a currency is not exchangeable
+
+ A18 An entity shall consider how much detail is necessary to satisfy the disclosure objective in paragraph 57A. An entity shall disclose the information specified in paragraphs A19-A20 and any additional information necessary to meet the disclosure objective in paragraph 57A.
+
+ A19 In applying paragraph 57A, an entity shall disclose:
+
+ (a) the currency and a description of the restrictions that result in that currency not being exchangeable into the other currency;
+
+ (b) a description of affected transactions;
+
+ (c) the carrying amount of affected assets and liabilities;
+
+ (d) the spot exchange rates used and whether those rates are:
+
+ i. observable exchange rates without adjustment (see paragraphs A12-A16); or
+
+ ii. spot exchange rates estimated using another estimation technique (see paragraph A17);
+
+ (e) a description of any estimation technique the entity has used, and qualitative and quantitative information about the inputs and assumptions used in that estimation technique; and
+
+ (f) qualitative information about each type of risk to which the entity is exposed because the currency is not exchangeable into the other currency, and the nature and carrying amount of assets and liabilities exposed to each type of risk.
+
+ A20 When a foreign operation&rsquo;s functional currency is not exchangeable into the presentation currency or, if applicable, the presentation currency is not exchangeable into a foreign operation&rsquo;s functional currency, an entity shall also disclose:
+
+ (a) the name of the foreign operation; whether the foreign operation is a subsidiary, joint operation, joint venture, associate or branch; and its principal place of business;
+
+ (b) summarised financial information about the foreign operation; and
+
+ (c) the nature and terms of any contractual arrangements that could require the entity to provide financial support to the foreign operation, including events or circumstances that could expose the entity to a loss.
+
+ 12Appendix B
+
+Foreign Currency Transactions and Advance Consideration
+
+This appendix is an integral part of the Ind AS
+
+Background
+
+1 Paragraph 21 of Ind AS 21, The Effects of Changes in Foreign Exchange Rates, requires an entity to record a foreign currency transaction, on initial recognition in its functional currency, by applying to the foreign currency amount the spot exchange rate between the functional currency and the foreign currency (the exchange rate) at the date of the transaction. Paragraph 22 of Ind AS 21 states that the date of the transaction is the date on which the transaction first qualifies for recognition in accordance with Ind AS Standards (Standards).
+
+2 When an entity pays or receives consideration in advance in a foreign currency, it generally recognises a non-monetary asset or non- monetary liability13 before the recognition of the related asset, expense or income. The related asset, expense or income (or part of it) is the amount recognised applying relevant Standards, which results in the derecognition of the non-monetary asset or non-monetary liability arising from the advance consideration.
+
+3 Initially, the issue was how to determine &lsquo;the date of the transaction&rsquo; applying paragraphs 21 -22 of Ind AS 21 when recognising revenue. The question specifically addressed circumstances in which an entity recognises a non-monetary liability arising from the receipt of advance consideration before it recognises the related revenue. It was noted that the receipt or payment of advance consideration in a foreign currency is not restricted to revenue transactions. Accordingly, this appendix clarifies the date of the transaction for the purpose of determining the exchange rate to use on initial recognition of the related asset, expense or income when an entity has received or paid advance consideration in a foreign currency.
+
+Scope
+
+4 This Appendix applies to a foreign currency transaction (or part of it) when an entity recognises a non-monetary asset or non-monetary liability arising from the payment or receipt of advance consideration before the entity recognises the related asset, expense or income (or part of it).
+
+5 This Appendix does not apply when an entity measures the related asset, expense or income on initial recognition:
+
+ (a) at fair value; or
+
+ (b) at the fair value of the consideration paid or received at a date other than the date of initial recognition of the non-monetary asset or non-monetary liability arising from advance consideration (for example, the measurement of goodwill applying Ind AS 103, Business Combinations).
+
+6 An entity is not required to apply this Appendix to:
+
+ (a) income taxes; or
+
+ (b) insurance contracts (including reinsurance contracts) that it issues or reinsurance contracts that it holds.
+
+Issue
+
+7 his Appendix addresses how to determine the date of the transaction for the purpose of determining the exchange rate to use on initial recognition of the related asset, expense or income (or part of it) on the derecognition of a non-monetary asset or non-monetary liability arising from the payment or receipt of advance consideration in a foreign currency.
+
+Accounting Principles
+
+8 Applying paragraphs 21-22 of Ind AS 21, the date of the transaction for the purpose of determining the exchange rate to use on initial recognition of the related asset, expense or income (or part of it) is the date on which an entity initially recognises the non-monetary asset or non-monetary liability arising from the payment or receipt of advance consideration.
+
+9 If there are multiple payments or receipts in advance, the entity shall determine a date of the transaction for each payment or receipt of advance consideration.
+
+Effective date and transition of Appendix B
+
+This is an integral part of Appendix B and has the same authority as the other parts of the Appendix B.
+
+Effective date
+
+A1 An entity shall apply this Appendix for annual reporting periods beginning on or after April 1, 2018.
+
+A2 On initial application, an entity shall apply this Appendix either:
+
+ (a) retrospectively applying Ind AS 8, Accounting Policies, Changes in Accounting Estimates and Errors; or
+
+ (b) prospectively to all assets, expenses and income in the scope of the Appendix initially recognised on or after:
+
+ (i) the beginning of the reporting period in which the entity first applies the Appendix; or
+
+ (ii) the beginning of a prior reporting period presented as comparative information in the financial statements of the reporting period in which the entity first applies the Appendix.
+
+A3 An entity that applies paragraph A2(b) shall, on initial application, apply the Appendix to assets, expenses and income initially recognised on or after the beginning of the reporting period in paragraph A2(b)(i) or (ii) for which the entity has recognised non- monetary assets or non-monetary liabilities arising from advance consideration before that date.
+
+14Appendix C
+
+References to matters contained in other Indian Accounting Standards
+
+This Appendix is an integral part of the Ind AS.
+
+This appendix lists the appendix which is a part of another Indian Accounting Standard and makes reference to Ind AS 21, The Effects of Changes in Foreign Exchange Rates.
+
+1. Appendix C, Hedges of a Net Investment in a Foreign Operation, contained in Ind AS 109, Financial instruments makes reference to this Standard also.
+
+ Appendix 1
+
+Note15: This Appendix is not a part of the Indian Accounting Standard. The purpose of this Appendix is only to bring out the major differences, if any, between Indian Accounting Standard (Ind AS) 21 and the corresponding International Accounting Standard (IAS) 21, The Effects of Changes in Foreign Exchange Rates, and IFRIC 22 Foreign Currency Transactions and Advance Consideration issued by the International Accounting Standards Board.
+
+16Comparison with IAS 21, The Effects of Changes in Foreign Exchange Rates and IFRIC 22
+
+1 The transitional provisions given in IAS 21 have not been given in the Ind AS 21, since all transitional provisions related to Indian ASs, wherever considered appropriate, have been included in Ind AS 101, First-time Adoption of Indian Accounting Standards, corresponding to IFRS 1, First-time Adoption of International Financial Reporting Standards.
+
+2 Paragraph 7AA has been inserted to scope out the long-term foreign currency monetary items for which an entity has opted for the exemption given in paragraph D13AA of Appendix D to Ind AS 101 allowing to continue the policy adopted for accounting for exchange differences arising from translation of such long-term foreign currency monetary items recognised in the financial statements for the period ending immediately before beginning of the first Ind AS financial reporting period as per the previous GAAP.
+
+3 When there is a change in functional currency of either the reporting currency or a significant foreign operation, IAS 21 requires disclosure of that fact and the reason for the change in functional currency. Ind AS 21 requires an additional disclosure of the date of change in functional currency.
+
+4 Different terminology is used in this Standard eg, the term &lsquo;balance sheet&rsquo; is used instead of &lsquo;Statement of financial position&rsquo;.
+
+5 17Paragraphs 58-60J of IAS 21 have not been included in Ind AS 21 as these paragraphs relate to Effective date and transition. However, in order to maintain consistency with paragraph numbers of IAS 21, these paragraph numbers are retained in Ind AS 21.
+
+6 18Appendix C &lsquo;References to matters contained in other Indian Accounting Standards&rsquo;, has been included in Ind AS 21 to draw attention to guidance material already available in other Ind ASs, which is also relevant to the topic in Ind AS 21.
+
+Footnotes
+
+ #This Ind AS was notified vide G.S.R. 111(E) dated 16th February, 2015 and was amended vide Notification No. G.S.R. 310(E) dated 28th March, 2018 and G.S.R. 273(E) dated 30th March, 2019 and G.S.R. 291(E) dated 7th May, 2025.
+
+1 Inserted vide Notification No. G.S.R. 291(E) dated 7th May, 2025.
+
+2 Heading and paragraphs 8A-8B inserted vide Notification No. G.S.R. 291(E) dated 7th May, 2025.
+
+3Substituted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+4 Heading and paragraph 19A inserted vide Notification No. G.S.R. 291(E) dated 7th May, 2025.
+
+5 Substituted vide Notification No. G.S.R. 291(E) dated 7th May, 2025.
+
+7 Paragraphs 57A-57B inserted vide Notification No. G.S.R. 291(E) dated 7th May, 2025.
+
+8Heading and paragraphs 58-60K inserted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+*Refer Appendix 1.
+
+10 Paragraphs 60L-60M inserted vide Notification No. G.S.R. 291(E) dated 7th May, 2025.
+
+11 Inserted vide Notification No. G.S.R. 291(E) dated 7th May, 2025.
+
+12Appendix inserted vide Notification No. G.S.R. 310(E) dated 28th March, 2018.
+
+13For example, paragraph 106 of Ind AS 115, Revenue from Contracts with Customers, requires that if a customer pays consideration, or an entity has a right to an amount of consideration that is unconditional (ie a receivable), before the entity transfers a good or service to the customer, the entity shall present the contract as a contract liability when the payment is made or the payment is due (whichever is earlier).
+
+14 Earlier Appendix A to Ind AS 21, which has been shifted as Appendix C vide Notification No. G.S.R. 291(E) dated 7th May, 2025.
+
+15Substituted vide Notification No. G.S.R. 310(E) dated 28th March, 2018.
+
+16Substituted vide Notification No. G.S.R. 310(E) dated 28th March, 2018.
+
+17Inserted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+18Inserted vide Notification No. G.S.R. 291(E) dated 7th May, 2025
+
+ Trace a Member
+
+Official Directory
+
+Web Mail
+
+Contact Us
+
+ICAI Motto
+
+ |

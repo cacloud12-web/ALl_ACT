@@ -1,0 +1,473 @@
+INDIAN ACCOUNTING STANDARD 34
+
+INTERIM FINANCIAL REPORTING
+
+ CONTENTS
+
+ from paragraph
+
+ OBJECTIVE
+
+ SCOPE
+ 1
+
+ DEFINITIONS
+ 4
+
+ CONTENT OF AN INTERIM FINANCIAL REPORT
+ 5
+
+ Minimum components of an interim financial report
+ 8
+
+ Form and content of interim financial statements
+ 9
+
+ Significant events and transactions
+ 15
+
+ Other disclosures
+ 16A
+
+ Disclosure of compliance with Ind ASs
+ 19
+
+ Periods for which interim financial statements are required to be presented
+ 20
+
+ Materiality
+ 23
+
+ DISCLOSURE IN ANNUAL FINANCIAL STATEMENTS
+ 26
+
+ RECOGNITION AND MEASUREMENT
+ 28
+
+ Same accounting policies as annual
+ 28
+
+ Revenues received seasonally, cyclically, or occasionally
+
+ 37
+
+ Costs incurred unevenly during the financial year
+ 39
+
+ Use of estimates
+ 41
+
+ RESTATEMENT OF PREVIOUSLY REPORTED INTERIM
+ PERIODS
+ 43
+
+ EFFECTIVE DATE AND TRANSITION
+ 46
+
+APPENDICES
+
+Appendix A- Interim Financial Reporting and Impairment
+
+Appendix B- References to matters contained in other
+ Indian Accounting Standards
+
+Appendix 1- Comparison with IAS 34, Interim Financial
+ Reporting, and IFRIC 10
+
+Footnotes
+
+Interim Financial Reporting#
+
+(This Indian Accounting Standard includes paragraphs set in bold type and plain type, which have equal authority. Paragraphs in bold type indicate the main principles.)
+
+Objective
+
+The objective of this Standard is to prescribe the minimum content of an interim financial report and to prescribe the principles for recognition and measurement in complete or condensed financial statements for an interim period. Timely and reliable interim financial reporting improves the ability of investors, creditors, and others to understand an entity&rsquo;s capacity to generate earnings and cash flows and its financial condition and liquidity.
+
+Scope
+
+1 This Standard does not mandate which entities should be required to publish interim financial reports, how frequently, or how soon after the end of an interim period. However, governments, securities regulators, stock exchanges, and accountancy bodies often require entities whose debt or equity securities are publicly traded to publish interim financial reports1. This Standard applies if an entity is required or elects to publish an interim financial report in accordance with Indian Accounting Standards (Ind ASs). [Refer Appendix 1]
+
+2 Each financial report, annual or interim, is evaluated on its own for conformity to Ind ASs. The fact that an entity may not have provided interim financial reports during a particular financial year or may have provided interim financial reports that do not comply with this Standard does not prevent the entity&rsquo;s annual financial statements from conforming to Ind ASs if they otherwise do so.
+
+3 If an entity&rsquo;s interim financial report is described as complying with Ind ASs, it must comply with all of the requirements of this Standard. Paragraph 19 requires certain disclosures in that regard.
+
+Definitions
+
+4 The following terms are used in this Standard with the meanings specified:
+
+ Interim period is a financial reporting period shorter than a full financial year.
+
+ Interim financial report means a financial report containing either a complete set of financial statements (as described in Ind AS 1, Presentation of Financial Statements, or a set of condensed financial statements (as described in this Standard) for an interim period.
+
+Content of an interim financial report
+
+5 Ind AS 1 defines a complete set of financial statements as including the following components:
+
+ (a) a balance sheet as at the end of the period ;
+
+ (b) a statement of profit and loss for the period;
+
+ (c) a statement of changes in equity for the period;;
+
+ (d) a statement of cash flows for the period;
+
+ (e) 2notes, comprising material accounting policy information and other explanatory information;
+
+ (ea) comparative information in respect of the preceding period as specified in paragraphs 38 and 38A of Ind AS 1; and
+
+ (f) a balance sheet as at the beginning of the preceding period when an entity applies an accounting policy retrospectively or makes a retrospective restatement of items in its financial statements, or when it reclassifies items in its financial statements in accordance with paragraphs 40A-40D of Ind AS 1.
+
+6 In the interest of timeliness and cost considerations and to avoid repetition of information previously reported, an entity may be required to or may elect to provide less information at interim dates as compared with its annual financial statements. This Standard defines the minimum content of an interim financial report as including condensed financial statements and selected explanatory notes. The interim financial report is intended to provide an update on the latest complete set of annual financial statements. Accordingly, it focuses on new activities, events, and circumstances and does not duplicate information previously reported.
+
+7 Nothing in this Standard is intended to prohibit or discourage an entity from publishing a complete set of financial statements (as described in Ind AS 1) in its interim financial report, rather than condensed financial statements and selected explanatory notes. Nor does this Standard prohibit or discourage an entity from including in condensed interim financial statements more than the minimum line items or selected explanatory notes as set out in this Standard. The recognition and measurement guidance in this Standard applies also to complete financial statements for an interim period, and such statements would include all of the disclosures required by this Standard (particularly the selected note disclosures in paragraph 16A) as well as those required by other Ind ASs.
+
+Minimum components of an interim financial report
+
+8 An interim financial report shall include, at a minimum, the following components:
+
+ (a) a condensed balance sheet ;
+
+ (b) a condensed statement of profit and loss;
+
+ (c) a condensed statement of changes in equity;
+
+ (d) a condensed statement of cash flows; and
+
+ (e) selected explanatory notes.
+
+8A [Refer Appendix 1]
+
+Form and content of interim financial statements
+
+9 If an entity publishes a complete set of financial statements in its interim financial report, the form and content of those statements shall conform to the requirements of Ind AS 1 for a complete set of financial statements.
+
+10 If an entity publishes a set of condensed financial statements in its interim financial report, those condensed statements shall include, at a minimum, each of the headings and subtotals that were included in its most recent annual financial statements and the selected explanatory notes as required by this Standard. Additional line items or notes shall be included if their omission would make the condensed interim financial statements misleading.
+
+11 In the statement that presents the components of profit or loss for an interim period, an entity shall present basic and diluted earnings per share for that period when the entity is within the scope of Ind AS 33, Earnings per Share.
+
+11A [Refer Appendix 1]
+
+12 [Refer Appendix 1]
+
+13 [Refer Appendix 1]
+
+14 An interim financial report is prepared on a consolidated basis if the entity&rsquo;s most recent annual financial statements were consolidated statements. The parent&rsquo;s separate financial statements are not consistent or comparable with the consolidated statements in the most recent annual financial report. If an entity&rsquo;s annual financial report included the parent&rsquo;s separate financial statements in addition to consolidated financial statements, this Standard neither requires nor prohibits the inclusion of the parent&rsquo;s separate statements in the entity&rsquo;s interim financial report.
+
+Significant events and transactions
+
+15 An entity shall include in its interim financial report an explanation of events and transactions that are significant to an understanding of the changes in financial position and performance of the entity since the end of the last annual reporting period. Information disclosed in relation to those events and transactions shall update the relevant information presented in the most recent annual financial report.
+
+15A A user of an entity&rsquo;s interim financial report will have access to the most recent annual financial report of that entity. Therefore, it is unnecessary for the notes to an interim financial report to provide relatively insignificant updates to the information that was reported in the notes in the most recent annual financial report.
+
+15B The following is a list of events and transactions for which disclosures would be required if they are significant: the list is not exhaustive.
+
+ (a) the write-down of inventories to net realisable value and the reversal of such a write-down;
+
+ (b) 3recognition of a loss from the impairment of financial assets, property, plant and equipment, intangible assets, assets arising from contracts with customers, or other assets, and the reversal of such an impairment loss;
+
+ (c) the reversal of any provisions for the costs of restructuring;
+
+ (d) acquisitions and disposals of items of property, plant and equipment;
+
+ (e) commitments for the purchase of property, plant and equipment;
+ (f) litigation settlements;
+
+ (g) corrections of prior period errors;
+
+ (h) changes in the business or economic circumstances that affect the fair value of the entity's financial assets and financial liabilities, whether those assets or liabilities are recognised at fair value or amortised cost;
+
+ (i) any loan default or breach of a loan agreement that has not been remedied on or before the end of the reporting period;
+ (j) related party transactions;
+
+ (k) transfers between levels of the fair value hierarchy used in measuring the fair value of financial instruments;
+
+ (l) changes in the classification of financial assets as a result of a change in the purpose or use of those assets; and
+
+ (m) changes in contingent liabilities or contingent assets.
+
+15C Individual Ind ASs provide guidance regarding disclosure requirements for many of the items listed in paragraph 15B. When an event or transaction is significant to an understanding of the changes in an entity&rsquo;s financial position or performance since the last annual reporting period, its interim financial report should provide an explanation of and an update to the relevant information included in the financial statements of the last annual reporting period.
+
+16-18 [Refer Appendix 1]
+
+Other Disclosures
+
+ 16A 4In addition to disclosing significant events and transactions in accordance with paragraphs 15-15C, an entity shall include the following information, in the notes to its interim financial statements, or elsewhere in the interim financial report. The following disclosures shall be given either in the interim financial statements or incorporated by cross-reference from the interim financial statements to some other statement (such as management commentary or risk report) that is available to users of the financial statements on the same terms as the interim financial statements and at the same time. If users of the financial statements do not have access to the information incorporated by cross reference on the same terms and at the same time, the interim financial report is incomplete. The information shall normally be reported on a financial year-to-date basis.
+
+ (a) a statement that the same accounting policies and methods of computation are followed in the interim financial statements as compared with the most recent annual financial statements or, if those policies or methods have been changed, a description of the nature and effect of the change.
+
+(b) explanatory comments about the seasonality or cyclicality of interim operations.
+
+(c) the nature and amount of items affecting assets, liabilities, equity, net income or cash flows that are unusual because of their nature, size or incidence.
+
+ (d) the nature and amount of changes in estimates of amounts reported in prior interim periods of the current financial year or changes in estimates of amounts reported in prior financial years.
+
+(e) issues, repurchases and repayments of debt and equity securities.
+
+(f) dividends paid (aggregate or per share) separately for ordinary shares and other shares5.
+
+(g) the following segment information (disclosure of segment information is required in an entity&rsquo;s interim financial report only if Ind AS 108, Operating Segments, requires that entity to disclose segment information in its annual financial statements):
+
+ (i) revenues from external customers, if included in the measure of segment profit or loss reviewed by the chief operating decision maker or otherwise regularly provided to the chief operating decision maker.
+
+ (ii) intersegment revenues, if included in the measure of segment profit or loss reviewed by the chief operating decision maker or otherwise regularly provided to the chief operating decision maker.
+
+ (iii) a measure of segment profit or loss.
+
+ (iv) a measure of total assets and liabilities for a particular reportable segment if such amounts are regularly provided to the chief operating decision maker and if there has been a material change from the amount disclosed in the last annual financial statements for that reportable segment.
+
+ (v) a description of differences from the last annual financial statements in the basis of segmentation or in the basis of measurement of segment profit or loss.
+
+ (vi) a reconciliation of the total of the reportable segments&rsquo; measures of profit or loss to the entity&rsquo;s profit or loss before tax expense (tax income) and discontinued operations. However, if an entity allocates to reportable segments items such as tax expense (tax income), the entity may reconcile the total of the segments&rsquo; measures of profit or loss to profit or loss after those items. Material reconciling items shall be separately identified and described in that reconciliation.
+
+ (h) events after the interim period that have not been reflected in the financial statements for the interim period.
+
+ (i) the effect of changes in the composition of the entity during the interim period, including business combinations, obtaining or losing control of subsidiaries and long-term investments, restructurings, and discontinued operations. In the case of business combinations, the entity shall disclose the information required by Ind AS 103, Business Combinations.
+
+ (j) for financial instruments, the disclosures about fair value required by paragraphs 91-93(h), 94-96, 98 and 99 of Ind AS 113, Fair Value Measurement, and paragraphs 25, 26 and 28-30 of Ind AS 107, Financial Instruments: Disclosures.
+
+ (k) for entities becoming, or ceasing to be, investment entities, as defined in Ind AS 110, Consolidated Financial Statements, the disclosures in Ind AS 112, Disclosure of Interests in Other Entities paragraph 9B.
+
+ (l) 6the disaggregation of revenue from contracts with customers required by paragraphs 114-115 of Ind AS 115, Revenue from Contracts with Customers.
+
+Disclosure of compliance with Ind ASs
+
+19 If an entity&rsquo;s interim financial report is in compliance with this Standard, that fact shall be disclosed. An interim financial report shall not be described as complying with Ind ASs unless it complies with all of the requirements of Ind ASs.
+
+Periods for which interim financial statements are required to be presented
+
+20 Interim reports shall include interim financial statements (condensed or complete) for periods as follows:
+
+ (a) balance sheet as of the end of the current interim period and a comparative balance sheet as of the end of the immediately preceding financial year.
+
+ (b) statements of profit and loss for the current interim period and cumulatively for the current financial year to date, with comparative statements of profit and loss for the comparable interim periods (current and year-to-date) of the immediately preceding financial year.
+
+ (c) statement of changes in equity cumulatively for the current financial year to date, with a comparative statement for the comparable year-to-date period of the immediately preceding financial year.
+
+ (d) statement of cash flows cumulatively for the current financial year to date, with a comparative statement for the comparable year-to-date period of the immediately preceding financial year
+
+21 For an entity whose business is highly seasonal, financial information for the twelve months up to the end of the interim period and comparative information for the prior twelve-month period may be useful. Accordingly, entities whose business is highly seasonal are encouraged to consider reporting such information in addition to the information called for in the preceding paragraph.
+
+22 [Refer Appendix 1]
+
+Materiality
+
+23 In deciding how to recognise, measure, classify, or disclose an item for interim financial reporting purposes, materiality shall be assessed in relation to the interim period financial data. In making assessments of materiality, it shall be recognised that interim measurements may rely on estimates to a greater extent than measurements of annual financial data.
+
+24 7Ind AS 1 defines material information and requires separate disclosure of material items, including (for example) discontinued operations, and Ind AS 8, Accounting Policies, Changes in Accounting Estimates and Errors requires disclosure of changes in accounting estimates, errors, and changes in accounting policies. The two Standards do not contain quantified guidance as to materiality.
+
+25 While judgement is always required in assessing materiality, this Standard bases the recognition and disclosure decision on data for the interim period by itself for reasons of understandability of the interim figures. Thus, for example, unusual items, changes in accounting policies or estimates, and errors are recognised and disclosed on the basis of materiality in relation to interim period data to avoid misleading inferences that might result from non-disclosure. The overriding goal is to ensure that an interim financial report includes all information that is relevant to understanding an entity&rsquo;s financial position and performance during the interim period.
+
+Disclosure in annual financial statements
+
+26 If an estimate of an amount reported in an interim period is changed significantly during the final interim period of the financial year but a separate financial report is not published for that final interim period, the nature and amount of that change in estimate shall be disclosed in a note to the annual financial statements for that financial year.
+
+27 Ind AS 8 requires disclosure of the nature and (if practicable) the amount of a change in estimate that either has a material effect in the current period or is expected to have a material effect in subsequent periods. Paragraph 16A(d) of this Standard requires similar disclosure in an interim financial report. Examples include changes in estimate in the final interim period relating to inventory write-downs, restructurings, or impairment losses that were reported in an earlier interim period of the financial year. The disclosure required by the preceding paragraph is consistent with the Ind AS 8 requirement and is intended to be narrow in scope-relating only to the change in estimate. An entity is not required to include additional interim period financial information in its annual financial statements.
+
+Recognition and measurement
+
+Same accounting policies as annual
+
+28 An entity shall apply the same accounting policies in its interim financial statements as are applied in its annual financial statements, except for accounting policy changes made after the date of the most recent annual financial statements that are to be reflected in the next annual financial statements. However, the frequency of an entity&rsquo;s reporting (annual, half-yearly, or quarterly) shall not affect the measurement of its annual results. To achieve that objective, measurements for interim reporting purposes shall be made on a year-to-date basis.
+
+29 Requiring that an entity apply the same accounting policies in its interim financial statements as in its annual statements may seem to suggest that interim period measurements are made as if each interim period stands alone as an independent reporting period. However, by providing that the frequency of an entity&rsquo;s reporting shall not affect the measurement of its annual results, paragraph 28 acknowledges that an interim period is a part of a larger financial year. Year-to-date measurements may involve changes in estimates of amounts reported in prior interim periods of the current financial year. But the principles for recognising assets, liabilities, income, and expenses for interim periods are the same as in annual financial statements.
+
+30 To illustrate:
+
+ (a) the principles for recognising and measuring losses from inventory write-downs, restructurings, or impairments in an interim period are the same as those that an entity would follow if it prepared only annual financial statements. However, if such items are recognised and measured in one interim period and the estimate changes in a subsequent interim period of that financial year, the original estimate is changed in the subsequent interim period either by accrual of an additional amount of loss or by reversal of the previously recognised amount;
+
+ (b) a cost that does not meet the definition of an asset at the end of an interim period is not deferred in the balance sheet either to await future information as to whether it has met the definition of an asset or to smooth earnings over interim periods within a financial year; and
+
+ (c) income tax expense is recognised in each interim period based on the best estimate of the weighted average annual income tax rate expected for the full financial year. Amounts accrued for income tax expense in one interim period may have to be adjusted in a subsequent interim period of that financial year if the estimate of the annual income tax rate changes.
+
+31 8Under the Conceptual Framework for Financial Reporting under Indian Accounting Standards (Conceptual Framework) issued by the Institute of Chartered Accountants of India, recognition is the process of capturing, for inclusion in the Balance Sheet or Statement of Profit and Loss, an item that meets the definition of one of the elements of the financial statements. The definitions of assets, liabilities, income, and expenses are fundamental to recognition, at the end of both annual and interim financial reporting periods.
+
+32 For assets, the same tests of future economic benefits apply at interim dates and at the end of an entity&rsquo;s financial year. Costs that, by their nature, would not qualify as assets at financial year-end would not qualify at interim dates either. Similarly, a liability at the end of an interim reporting period must represent an existing obligation at that date, just as it must at the end of an annual reporting period.
+
+33 9An essential characteristic of income (revenue) and expenses is that the related inflows and outflows of assets and liabilities have already taken place. If those inflows or outflows have taken place, the related revenue and expense are recognised; otherwise they are not recognised. The Conceptual Framework does not allow the recognition of items in the balance sheet which do not meet the definition of assets or liabilities.
+
+34 In measuring the assets, liabilities, income, expenses, and cash flows reported in its financial statements, an entity that reports only annually is able to take into account information that becomes available throughout the financial year. Its measurements are, in effect, on a year-to-date basis.
+
+35 An entity that reports half-yearly uses information available by mid- year or shortly thereafter in making the measurements in its financial statements for the first six-month period and information available by year-end or shortly thereafter for the twelve-month period. The twelve- month measurements will reflect possible changes in estimates of amounts reported for the first six-month period. The amounts reported in the interim financial report for the first six-month period are not retrospectively adjusted. Paragraphs 16A(d) and 26 require, however, that the nature and amount of any significant changes in estimates be disclosed.
+
+36 An entity that reports more frequently than half-yearly measures income and expenses on a year-to-date basis for each interim period using information available when each set of financial statements is being prepared. Amounts of income and expenses reported in the current interim period will reflect any changes in estimates of amounts reported in prior interim periods of the financial year. The amounts reported in prior interim periods are not retrospectively adjusted. Paragraphs 16A(d) and 26 require, however, that the nature and amount of any significant changes in estimates be disclosed.
+
+Revenues received seasonally, cyclically, or occasionally
+
+37 Revenues that are received seasonally, cyclically, or occasionally within a financial year shall not be anticipated or deferred as of an interim date if anticipation or deferral would not be appropriate at the end of the entity&rsquo;s financial year.
+
+38 Examples include dividend revenue, royalties, and government grants. Additionally, some entities consistently earn more revenues in certain interim periods of a financial year than in other interim periods, for example, seasonal revenues of retailers. Such revenues are recognised when they occur.
+
+Costs incurred unevenly during the financial year
+
+39 Costs that are incurred unevenly during an entity&rsquo;s financial year shall be anticipated or deferred for interim reporting purposes if, and only if, it is also appropriate to anticipate or defer that type of cost at the end of the financial year.
+
+40 [Refer Appendix 1]
+
+Use of estimates
+
+41 The measurement procedures to be followed in an interim financial report shall be designed to ensure that the resulting information is reliable and that all material financial information that is relevant to an understanding of the financial position or performance of the entity is appropriately disclosed. While measurements in both annual and interim financial reports are often based on reasonable estimates, the preparation of interim financial reports generally will require a greater use of estimation methods than annual financial reports.
+
+42 [Refer Appendix 1]
+
+Restatement of previously reported interim periods
+
+43 A change in accounting policy, other than one for which the transition is specified by a new Ind AS, shall be reflected by:
+
+ (a) restating the financial statements of prior interim periods of the current financial year and the comparable interim periods of any prior financial years that will be restated in the annual financial statements in accordance with Ind AS 8; or
+
+ (b) when it is impracticable to determine the cumulative effect at the beginning of the financial year of applying a new accounting policy to all prior periods, adjusting the financial statements of prior interim periods of the current financial year, and comparable interim periods of prior financial years to apply the new accounting policy prospectively from the earliest date practicable.
+
+44 One objective of the preceding principle is to ensure that a single accounting policy is applied to a particular class of transactions throughout an entire financial year. Under Ind AS 8, a change in accounting policy is reflected by retrospective application, with restatement of prior period financial data as far back as is practicable. However, if the cumulative amount of the adjustment relating to prior financial years is impracticable to determine, then under Ind AS 8 the new policy is applied prospectively from the earliest date practicable. The effect of the principle in paragraph 43 is to require that within the current financial year any change in accounting policy is applied either retrospectively or, if that is not practicable, prospectively, from no later than the beginning of the financial year.
+
+45 To allow accounting changes to be reflected as of an interim date within the financial year would allow two differing accounting policies to be applied to a particular class of transactions within a single financial year. The result would be interim allocation difficulties, obscured operating results, and complicated analysis and understandability of interim period information.
+
+10Effective date and transition
+
+46*
+
+47*
+
+48*
+
+49*
+
+50*
+
+51*
+
+52*
+
+53*
+
+54*
+
+55 As a consequence of issuance of Ind AS 115, Revenue from Contracts with Customers, paragraph 15B and 16A are amended. An entity shall apply those amendments when it applies Ind AS 115.
+
+56-57 11[Refer Appendix 1]
+
+58 12Amendments to References to the Conceptual Framework in Ind AS issued in 2021 amended paragraphs 31 and 33. An entity shall apply those amendments for annual periods beginning on or after 1 April 2021. An entity shall apply the amendments to Ind AS 34 retrospectively in accordance with Ind AS 8, Accounting Policies, Changes in Accounting Estimates and Errors. However, if an entity determines that retrospective application would be impracticable or would involve undue cost or effort, it shall apply the amendments to Ind AS 34 by reference to paragraphs 43- 45 of this Standard and paragraphs 23-28, 50-53 and 54F of Ind AS 8.
+
+59 13Definition of Material (Amendments to Ind AS 1 and Ind AS 8) amended paragraph 24. An entity shall apply those amendments when it applies the amendments to the definition of material in paragraph 7 of Ind AS 1 and paragraphs 5 and 6 of Ind AS 8.
+
+60 14Disclosure of Accounting Policies, which amends Ind AS 1, amended paragraph 5. An entity shall apply that amendment for annual reporting periods beginning on or after 1 April 2023.
+
+Appendix A
+
+Interim Financial Reporting and Impairment
+
+This appendix is an integral part of the Ind AS.
+
+Background
+
+1 An entity is required to assess goodwill for impairment at the end of each reporting period, and, if required, to recognise an impairment loss at that date in accordance with Ind AS 36. However, at the end of a subsequent reporting period, conditions may have so changed that the impairment loss would have been reduced or avoided had the impairment assessment been made only at that date. This appendix provides guidance on whether such impairment losses should ever be reversed.
+
+2 The appendix addresses the interaction between the requirements of Ind AS 34 and the recognition of impairment losses on goodwill in Ind AS 36, and the effect of that interaction on subsequent interim and annual financial statements.
+
+Issue
+
+3 Ind AS 34 paragraph 28 requires an entity to apply the same accounting policies in its interim financial statements as are applied in its annual financial statements. It also states that &lsquo;the frequency of an entity&rsquo;s reporting (annual, half-yearly, or quarterly) shall not affect the measurement of its annual results. To achieve that objective, measurements for interim reporting purposes shall be made on a year- to-date basis.&rsquo;
+
+4 Ind AS 36 paragraph 124 states that &lsquo;An impairment loss recognised for goodwill shall not be reversed in a subsequent period.&rsquo;
+
+5-6 [Refer Appendix 1]
+
+7 The appendix addresses the following issue:
+
+Should an entity reverse impairment losses recognised in an interim period on goodwill if a loss would not have been recognised, or a smaller loss would have been recognised, had an impairment assessment been made only at the end of a subsequent reporting period?
+
+Accounting Principle
+
+8 An entity shall not reverse an impairment loss recognised in a previous interim period in respect of goodwill.
+
+9 An entity shall not extend this accounting principle by analogy to other areas of potential conflict between Ind AS 34 and other Indian Accounting Standards.
+
+Appendix B
+
+References to matters contained in other Indian Accounting Standards
+
+This Appendix is an integral part of the Ind AS.
+
+1 Appendix C, Levies, contained in Ind AS 37, Provisions, Contingent Liabilities and Contingent Assets.
+
+ Appendix 1
+
+Note: This Appendix is not a part of the Indian Accounting Standard. The purpose of this Appendix is only to bring out the major differences, if any, between Indian Accounting Standard (Ind AS) 34 and the corresponding International Accounting Standard (IAS) 34, Interim Financial Reporting, and IFRIC 10, Interim Financial Reporting and Impairment, issued by the International Accounting Standards Board.
+
+Comparison with IAS 34, Interim Financial Reporting, and IFRIC 10
+
+1 With regard to preparation of statement of profit and loss, International Accounting Standard (IAS) 34, Interim Financial Reporting, provides option either to follow single statement approach or to follow two statement approaches. But, Ind AS 34 allows only single statement approach on the lines of Ind AS 1, Presentation of Financial Statements, which also allows only single statement approach. Paragraphs 8A and 11A of IAS 34 which provides the option are deleted. In order to maintain consistency with paragraph numbers of IAS 34, the paragraph numbers are retained in Ind AS 34.
+
+2 Different terminology is used in Ind AS 34 eg, the term &lsquo;balance sheet&rsquo; is used instead of &lsquo;Statement of financial position&rsquo; and &lsquo;Statement of Profit and Loss&rsquo; is used instead of &lsquo;Statement of comprehensive income&rsquo; or &lsquo;Statement of profit or loss and other comprehensive income&rsquo;.
+
+3 Last sentence of paragraph 1 of IAS 34 is deleted in Ind AS 34 since it is felt that the requirement to present interim financial report should be governed by the relevant law or regulation and not by way of an encouragement through an Accounting Standard.
+
+4 The following paragraph numbers appear as &lsquo;Deleted&rsquo; in IAS 34. In order to maintain consistency with paragraph numbers of IAS 34, the paragraph numbers are retained in Ind AS 34:
+
+ (i) paragraph 13
+
+ (ii) paragraph16
+
+ (iii) paragraphs17-18
+
+ (iv) paragraphs 5-6 of Appendix A
+
+5 Paragraph 12 of IAS 34 making reference to Implementation Guidance included in IAS 1 has been deleted in Ind AS 34, as Implementation Guidance is not an integral part of IAS 1. In order to maintain consistency with paragraph numbers of IAS 34, the paragraph number is retained in Ind AS 34.
+
+6 Following paragraphs making references to Illustrative examples which are not integral part of IAS 34 have been deleted in Ind AS 34. The paragraph numbers have been retained in Ind AS 34 in order to maintain consistency with paragraph numbers of IAS 34:
+
+ (i) Paragraph 22 making reference to Illustration A of &lsquo;Illustrative Examples&rsquo; illustrating the periods required to be presented by an entity that reports half yearly and an entity that reports quarterly.
+
+ (ii) Paragraph 40 making reference to Illustration B of &lsquo;Illustrative Examples&rsquo; illustrating the general recognition and measurement principles set out in paragraphs 28-39.
+
+ (iii) Paragraph 42 making reference to Illustration C of &lsquo;Illustrative Examples&rsquo; illustrating the use of estimates in interim periods.
+
+7 15Paragraphs 46-54 and 56-57 related to effective date have not been included in Ind AS 34 as these are not relevant in Indian context. However, in order to maintain consistency with paragraph numbers of IAS 34, these paragraph numbers are retained in Ind AS 34.
+
+Footnotes
+
+ #This Ind AS was notified vide G.S.R. 111(E) dated 16th February, 2015 and was amended vide Notification No. G.S.R. 365(E) dated 30th March, 2016, G.S.R. 310(E) dated 28th March, 2018, G.S.R. 463(E) dated 24th July, 2020, G.S.R. 419(E) dated 18th June, 2021 and G.S.R. 242(E) dated 31st March, 2023.
+
+ 1Unaudited Financial Results required to be prepared and presented under Clause 41 of Listing Agreement with stock exchanges is not an &lsquo;Interim Financial Report&rsquo; as defined in paragraph 4 of this Standard
+
+ 2Substituted vide Notification No. G.S.R. 365(E) dated 30th March, 2016 and, thereafter, substituted vide Notification No. G.S.R. 242(E) dated 31st March, 2023.
+
+ 3Substituted vide Notification No. G.S.R. 365(E) dated 30th March, 2016 and, thereafter, substituted vide Notification No. G.S.R. 310(E) dated 28th March, 2018.
+
+ 4Substituted vide Notification No. G.S.R. 365(E) dated 30th March, 2016.
+
+ 5Here 'ordinary' shares refer to 'equity' shares
+
+ 6Sub-paragraph (l) omitted vide Notification No. G.S.R. 365(E) dated 30th March, 2016 and, thereafter, inserted vide Notification No. G.S.R. 310(E) dated 28th March, 2018.
+
+ 7Substituted vide Notification No. G.S.R. 463(E) dated 24th July, 2020.
+
+ 8Substituted vide Notification No. G.S.R. 419(E) dated 18th June, 2021.
+
+ 9Substituted vide Notification No. G.S.R. 419(E) dated 18th June, 2021.
+
+ 10Heading and paragraphs 46-55 inserted vide Notification No. G.S.R. 310(E) dated 28th March, 2018.
+
+ * Refer Appendix 1
+
+ 11Inserted vide Notification No. G.S.R. 463(E) dated 24th July, 2020.
+
+ 12Inserted vide Notification No. G.S.R. 463(E) dated 24th July, 2020 and thereafter, substituted vide Notification No. G.S.R. 419(E) dated 18th June, 2021.
+
+ 13Inserted vide Notification No. G.S.R. 463(E) dated 24th July, 2020.
+
+ 14Inserted vide Notification No. G.S.R. 242(E) dated 31st March, 2023.
+
+ 15Inserted vide Notification No. G.S.R. 310(E) dated 28th March, 2018 and, thereafter, substituted vide Notification No G.S.R. 463(E) dated 24th July, 2020 and G.S.R. 419(E) dated 18th June, 2021.
+
+ Trace a Member
+
+Official Directory
+
+Web Mail
+
+Contact Us
+
+ICAI Motto
+
+ |

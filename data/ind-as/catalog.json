@@ -1,0 +1,65 @@
+{
+  "source": "https://indasaccess.icai.org/asb-publications.html",
+  "sourceLabel": "ICAI Compendium of Indian Accounting Standards",
+  "volume1": [
+    { "number": 101, "title": "First-time Adoption of Indian Accounting Standards", "intro": "Sets out the procedures for an entity's first Ind AS financial statements and for reporting during the mandatory transition period." },
+    { "number": 102, "title": "Share-based Payment", "intro": "Requires an entity to recognise share-based payment transactions in its financial statements, including grants of equity instruments and cash-settled schemes." },
+    { "number": 103, "title": "Business Combinations", "intro": "Establishes principles and requirements for how an acquirer recognises and measures identifiable assets, liabilities and goodwill in a business combination." },
+    { "number": 104, "title": "Insurance Contracts", "intro": "Specifies the accounting and disclosure for insurance contracts by entities that issue such contracts (superseded in part by Ind AS 117 for certain entities)." },
+    { "number": 105, "title": "Non-current Assets Held for Sale and Discontinued Operations", "intro": "Sets out requirements for classification, measurement and presentation of non-current assets held for sale and discontinued operations." },
+    { "number": 106, "title": "Exploration for and Evaluation of Mineral Resources", "intro": "Permits a temporary exemption from aspects of other Ind AS for exploration and evaluation expenditure." },
+    { "number": 107, "title": "Financial Instruments: Disclosures", "intro": "Requires disclosures that enable users to evaluate the significance of financial instruments and the nature and extent of risks arising from them." },
+    { "number": 108, "title": "Operating Segments", "intro": "Requires disclosure of information about an entity's operating segments, products and services, geographical areas and major customers." },
+    { "number": 109, "title": "Financial Instruments", "intro": "Establishes principles for recognising, measuring, presenting and disclosing financial assets and financial liabilities." },
+    { "number": 110, "title": "Consolidated Financial Statements", "intro": "Establishes principles for presenting and preparing consolidated financial statements when an entity controls one or more other entities." },
+    { "number": 111, "title": "Joint Arrangements", "intro": "Establishes principles for classifying joint arrangements and accounting for interests in joint operations and joint ventures." },
+    { "number": 112, "title": "Disclosure of Interests in Other Entities", "intro": "Requires disclosures that enable users to evaluate the nature of, and risks associated with, interests in other entities and the effects on financial position and performance." },
+    { "number": 113, "title": "Fair Value Measurement", "intro": "Defines fair value, sets out a framework for measuring fair value and requires disclosures about fair value measurements." },
+    { "number": 114, "title": "Regulatory Deferral Accounts", "intro": "Permits first-time adopters that are rate-regulated entities to continue recognising amounts related to regulatory deferral account balances." },
+    { "number": 115, "title": "Revenue from Contracts with Customers", "intro": "Establishes a five-step model for recognising revenue from contracts with customers based on transfer of promised goods or services." },
+    { "number": 116, "title": "Leases", "intro": "Sets out principles for lessees and lessors to recognise, measure, present and disclose leases, replacing the finance/operating lease model for lessees." },
+    { "number": 117, "title": "Insurance Contracts", "intro": "Establishes principles for recognition, measurement, presentation and disclosure of insurance contracts under the current Ind AS framework." }
+  ],
+  "volume2": [
+    { "number": 1, "title": "Presentation of Financial Statements", "intro": "Sets out overall requirements for financial statements, including fair presentation, going concern, accrual basis, materiality and comparative information." },
+    { "number": 2, "title": "Inventories", "intro": "Prescribes the accounting treatment for inventories, including cost formulas (FIFO, weighted average) and net realisable value." },
+    { "number": 7, "title": "Statement of Cash Flows", "intro": "Requires presentation of cash flows classified into operating, investing and financing activities during a period." },
+    { "number": 8, "title": "Accounting Policies, Changes in Accounting Estimates and Errors", "intro": "Sets out criteria for selecting and changing accounting policies, accounting for changes in estimates and correcting prior-period errors." },
+    { "number": 10, "title": "Events after the Reporting Period", "intro": "Deals with adjusting and non-adjusting events after the reporting period and when financial statements are authorised for issue." },
+    { "number": 12, "title": "Income Taxes", "intro": "Prescribes accounting for current and deferred tax, including recognition of deferred tax assets and liabilities." },
+    { "number": 16, "title": "Property, Plant and Equipment", "intro": "Prescribes recognition, measurement, depreciation and derecognition of property, plant and equipment." },
+    { "number": 19, "title": "Employee Benefits", "intro": "Prescribes accounting for short-term, post-employment, other long-term and termination benefits." },
+    { "number": 20, "title": "Accounting for Government Grants and Disclosure of Government Assistance", "intro": "Prescribes accounting for, and disclosure of, government grants and other forms of government assistance." },
+    { "number": 21, "title": "The Effects of Changes in Foreign Exchange Rates", "intro": "Determines how to include foreign currency transactions and foreign operations in financial statements and translate into presentation currency." },
+    { "number": 23, "title": "Borrowing Costs", "intro": "Prescribes capitalisation of borrowing costs that are directly attributable to acquisition, construction or production of qualifying assets." },
+    { "number": 24, "title": "Related Party Disclosures", "intro": "Requires disclosures of related party relationships, transactions and outstanding balances, including commitments." },
+    { "number": 27, "title": "Separate Financial Statements", "intro": "Prescribes the accounting and disclosure for investments in subsidiaries, joint ventures and associates when separate financial statements are prepared." },
+    { "number": 28, "title": "Investments in Associates and Joint Ventures", "intro": "Prescribes the application of the equity method to account for investments in associates and joint ventures." },
+    { "number": 29, "title": "Financial Reporting in Hyperinflationary Economies", "intro": "Requires financial statements of entities reporting in the currency of a hyperinflationary economy to be stated in terms of the measuring unit current at the end of the reporting period." },
+    { "number": 32, "title": "Financial Instruments: Presentation", "intro": "Establishes principles for presenting financial instruments as liabilities or equity and for offsetting financial assets and liabilities." },
+    { "number": 33, "title": "Earnings per Share", "intro": "Prescribes principles for calculating and presenting basic and diluted earnings per share for entities whose ordinary shares are publicly traded." },
+    { "number": 34, "title": "Interim Financial Reporting", "intro": "Prescribes minimum content of interim financial reports and principles for recognition and measurement in complete or condensed interim financial statements." },
+    { "number": 36, "title": "Impairment of Assets", "intro": "Ensures assets are not carried at more than recoverable amount and prescribes procedures for measuring recoverable amount and recognising impairment losses." },
+    { "number": 37, "title": "Provisions, Contingent Liabilities and Contingent Assets", "intro": "Sets out recognition criteria and measurement bases for provisions, and rules for contingent liabilities and contingent assets." },
+    { "number": 38, "title": "Intangible Assets", "intro": "Prescribes recognition, measurement and amortisation of intangible assets, including research and development expenditure." },
+    { "number": 40, "title": "Investment Property", "intro": "Prescribes accounting for investment property and disclosure requirements for fair value model and cost model." },
+    { "number": 41, "title": "Agriculture", "intro": "Prescribes accounting for biological assets related to agricultural activity and government grants for biological assets." }
+  ],
+  "guidance": [
+    {
+      "number": "GM",
+      "title": "Guidance Material (ICAI Compendium)",
+      "intro": "ICAI publishes guidance material accompanying Ind AS, derived from IFRS Part B (implementation guidance, illustrative examples and accompanying guidance). Read Ind AS together with this material for practical application."
+    },
+    {
+      "number": "IE",
+      "title": "Illustrative Examples",
+      "intro": "Illustrative examples in the ICAI Compendium demonstrate the application of Ind AS requirements to typical fact patterns. They do not add to or override the standards."
+    },
+    {
+      "number": "BFC",
+      "title": "IFRS Basis for Conclusions",
+      "intro": "Ind AS are converged with IFRS Standards. IFRS Part C (Basis for Conclusions) explains the rationale behind requirements and is published alongside the ICAI Compendium for reference."
+    }
+  ]
+}

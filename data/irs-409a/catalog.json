@@ -1,0 +1,50 @@
+{
+  "source": "https://www.law.cornell.edu/uscode/text/26/409A",
+  "sourceLabel": "IRC Section 409A and Treas. Reg. Section 1.409A-1 through Section 1.409A-6",
+  "statute": [
+    {
+      "number": "409A",
+      "title": "Inclusion in gross income of deferred compensation under nonqualified deferred compensation plans",
+      "sourceFile": "sources/409A.txt",
+      "intro": "IRC Section 409A governs nonqualified deferred compensation plans, including constructive receipt rules, distribution timing requirements, and tax penalties for plan failures."
+    }
+  ],
+  "regulations": [
+    {
+      "number": "1.409A-1",
+      "title": "Definitions and covered plans",
+      "sourceFile": "sources/1-409A-1.txt",
+      "intro": "Defines nonqualified deferred compensation plans, deferral of compensation, plan coverage, and key terms used throughout the Section 409A regulations."
+    },
+    {
+      "number": "1.409A-2",
+      "title": "Deferral elections and transfers",
+      "sourceFile": "sources/1-409A-2.txt",
+      "intro": "Prescribes initial and subsequent deferral election rules, timing requirements, and permissible transfers between plans."
+    },
+    {
+      "number": "1.409A-3",
+      "title": "Permitted payments and acceleration rules",
+      "sourceFile": "sources/1-409A-3.txt",
+      "intro": "Sets out permissible payment events and schedules, change-in-control rules, and the prohibition on acceleration of payments (with specified exceptions)."
+    },
+    {
+      "number": "1.409A-4",
+      "title": "Calculation of income inclusion",
+      "sourceFile": "sources/1-409A-4.txt",
+      "intro": "Reserved section in the current Code of Federal Regulations."
+    },
+    {
+      "number": "1.409A-5",
+      "title": "Funding",
+      "sourceFile": "sources/1-409A-5.txt",
+      "intro": "Reserved section in the current Code of Federal Regulations."
+    },
+    {
+      "number": "1.409A-6",
+      "title": "Application of section 409A and effective dates",
+      "sourceFile": "sources/1-409A-6.txt",
+      "intro": "Provides statutory application dates, grandfathering rules, material modification standards, and transition guidance for Section 409A."
+    }
+  ]
+}

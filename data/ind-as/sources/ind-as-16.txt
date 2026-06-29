@@ -1,0 +1,693 @@
+Property, Plant and Equipment#
+
+(This Indian Accounting Standard includes paragraphs set in bold type and plain type, which have equal authority. Paragraphs in bold type indicate the main principles.)
+
+Objective
+
+ 1 The objective of this Standard is to prescribe the accounting treatment for property, plant and equipment so that users of the financial statements can discern information about an entity&rsquo;s investment in its property, plant and equipment and the changes in such investment. The principal issues in accounting for property, plant and equipment are the recognition of the assets, the determination of their carrying amounts and the depreciation charges and impairment losses to be recognised in relation to them.
+
+Scope
+
+2 This Standard shall be applied in accounting for property, plant and equipment except when another Standard requires or permits a different accounting treatment.
+
+3 This Standard does not apply to:
+
+ (a) property, plant and equipment classified as held for sale in accordance with Ind AS 105, Non-current Assets Held for Sale and Discontinued Operations.
+
+ (b) biological assets related to agricultural activity other than bearer plants (See Ind AS 41, Agriculture). This Standard applies to bearer plants but it does not apply to the produce on bearer plants.
+
+ (c) the recognition and measurement of exploration and evaluation assets (see Ind AS 106, Exploration for and Evaluation of Mineral Resources).
+
+ (d) mineral rights and mineral reserves such as oil, natural gas and similar non-regenerative resources.
+
+However, this Standard applies to property, plant and equipment used to develop or maintain the assets described in (b)-(d).
+
+4 Omitted1
+
+5 2An entity accounting for investment property in accordance with Ind AS 40, Investment Property, shall use the cost model in this Standard for owned investment property.
+
+Definitions
+
+6 The following terms are used in this Standard with the meanings specified:
+
+ A bearer plant is a living plant that:
+
+ (a) is used in the production or supply of agricultural produce;
+
+ (b) is expected to bear produce for more than one period; and
+
+ (c) has a remote likelihood of being sold as agricultural produce, except for incidental scrap sales.
+
+.
+
+ Carrying amount is the amount at which an asset is recognised after deducting any accumulated depreciation and accumulated impairment losses.
+
+ Cost is the amount of cash or cash equivalents paid or the fair value of the other consideration given to acquire an asset at the time of its acquisition or construction or, where applicable, the amount attributed to that asset when initially recognised in accordance with the specific requirements of other Indian Accounting Standards, eg Ind AS 102, Share-based Payment.
+
+ Depreciable amount is the cost of an asset, or other amount substituted for cost, less its residual value.
+
+ Depreciation is the systematic allocation of the depreciable amount of an asset over its useful life.
+
+ Entity-specific value is the present value of the cash flows an entity expects to arise from the continuing use of an asset and from its disposal at the end of its useful life or expects to incur when settling a liability.
+
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. (See Ind AS 113, Fair Value Measurement.)
+
+ An impairment loss is the amount by which the carrying amount of an asset exceeds its recoverable amount.
+
+ Property, plant and equipment are tangible items that:
+
+ (a) are held for use in the production or supply of goods or services, for rental to others, or for administrative purposes; and
+
+ (b) are expected to be used during more than one period.
+
+ 3Recoverable amount is the higher of an asset&rsquo;s fair value less costs of disposal and its value in use.
+
+ The residual value of an asset is the estimated amount that an entity would currently obtain from disposal of the asset, after deducting the estimated costs of disposal, if the asset were already of the age and in the condition expected at the end of its useful life.
+
+ Useful life is:
+
+ (a) the period over which an asset is expected to be available for use by an entity; or
+
+ (b) the number of production or similar units expected to be obtained from the asset by an entity.
+
+Recognition
+
+7 The cost of an item of property, plant and equipment shall be recognised as an asset if, and only if:
+
+ (a) it is probable that future economic benefits associated with the item will flow to the entity; and
+
+ (b) the cost of the item can be measured reliably.
+
+8 Items such as spare parts, stand-by equipment and servicing equipment are recognised in accordance with this Ind AS when they meet the definition of property, plant and equipment. Otherwise, such items are classified as inventory.
+
+9 This Standard does not prescribe the unit of measure for recognition, ie what constitutes an item of property, plant and equipment. Thus, judgement is required in applying the recognition criteria to an entity&rsquo;s specific circumstances. It may be appropriate to aggregate individually insignificant items, such as moulds, tools and dies, and to apply the criteria to the aggregate value.
+
+10 4An entity evaluates under this recognition principle all its property, plant and equipment costs at the time they are incurred. These costs include costs incurred initially to acquire or construct an item of property, plant and equipment and costs incurred subsequently to add to, replace part of, or service it. The cost of an item of property, plant and equipment may include costs incurred relating to leases of assets that are used to construct, add to, replace part of or service an item of property, plant and equipment, such as depreciation of right -of-use assets.
+
+ Initial costs
+
+11 Items of property, plant and equipment may be acquired for safety or environmental reasons. The acquisition of such property, plant and equipment, although not directly increasing the future economic benefits of any particular existing item of property, plant and equipment, may be necessary for an entity to obtain the f uture economic benefits from its other assets. Such items of property, plant and equipment qualify for recognition as assets because they enable an entity to derive future economic benefits from related assets in excess of what could be derived had those items not been acquired. For example, a chemical manufacturer may install new chemical handling processes to comply with environmental requirements for the production and storage of dangerous chemicals; related plant enhancements are recognised as an asset because without them the entity is unable to manufacture and sell chemicals. However, the resulting carrying amount of such an asset and related assets is reviewed for impairment in accordance with Ind AS 36, Impairment of Assets.
+
+Subsequent costs
+
+12 Under the recognition principle in paragraph 7, an entity does not recognise in the carrying amount of an item of property, plant and equipment the costs of the day-to-day servicing of the item. Rather, these costs are recognised in profit or loss as incurred. Costs of day- to-day servicing are primarily the costs of labour and consumables, and may include the cost of small parts. The purpose of these expenditures is often described as for the &lsquo;repairs and maintenance&rsquo; of the item of property, plant and equipment.
+
+13 Parts of some items of property, plant and equipment may require replacement at regular intervals. For example, a furnace may require relining after a specified number of hours of use, or aircraft interiors such as seats and galleys may require replacement several times during the life of the airframe. Items of property, plant and equipment may also be acquired to make a less frequently recurring replacement, such as replacing the interior walls of a building, or to make a nonrecurring replacement. Under the recognition principle in paragraph 7, an entity recognises in the carrying amount of an item of property, plant and equipment the cost of replacing part of such an item when that cost is incurred if the recognition criteria are met. The carrying amount of those parts that are replaced is derecognised in accordance with the derecognition provisions of this Standard (see paragraphs 67-72).
+
+14 A condition of continuing to operate an item of property, plant and equipment (for example, an aircraft) may be performi ng regular major inspections for faults regardless of whether parts of the item are replaced. When each major inspection is performed, its cost is recognised in the carrying amount of the item of property, plant and equipment as a replacement if the recognition criteria are satisfied. Any remaining carrying amount of the cost of the previous inspection (as distinct from physical parts) is derecognised. This occurs regardless of whether the cost of the previous inspection was identified in the transaction in which the item was acquired or constructed. If necessary, the estimated cost of a future similar inspection may be used as an indication of what the cost of the existing inspection component was when the item was acquired or constructed.
+
+Measurement at recognition
+
+15 An item of property, plant and equipment that qualifies for recognition as an asset shall be measured at its cost.
+
+Elements of cost
+
+16 The cost of an item of property, plant and equipment comprises:
+
+ (a) its purchase price, including import duties and non-refundable purchase taxes, after deducting trade discounts and rebates.
+
+ (b) any costs directly attributable to bringing the asset to the location and condition necessary for it to be capable of operating in the manner intended by management.
+
+ (c) the initial estimate of the costs of dismantling and removing the item and restoring the site on which it is located, the obligation for which an entity incurs either when the item is acquired or as a consequence of having used the item during a particular period for purposes other than to produce inventories during that period.
+
+17 Examples of directly attributable costs are:
+
+ (a) costs of employee benefits (as defined in Ind AS 19, Employee Benefits) arising directly from the construction or acquisition of the item of property, plant and equipment;
+
+ (b) costs of site preparation;
+
+ (c) initial delivery and handling costs;
+
+ (d) installation and assembly costs;
+
+ (e) 5costs of testing whether the asset is functioning properly, after deducting the net proceeds from selling any items produced while bringing the asset to that location and condition (such as samples produced when testing equipment). Excess of net sale proceeds of items produced over the cost of testing, if any, shall not be recognised in the profit or loss but deducted from the directly attributable costs considered as part of cost of an item of property, plant, and equipment; and
+
+ (f) professional fees.
+
+18 An entity applies Ind AS 2, Inventories, to the costs of obligations for dismantling, removing and restoring the site on which an item is located that are incurred during a particular period as a consequence of having used the item to produce inventories during that period. The obligations for costs accounted for in accordance with Ind AS 2 or Ind AS 16 are recognised and measured in accordance with Ind AS 37, Provisions, Contingent Liabilities and Contingent Assets.
+
+19 Examples of costs that are not costs of an item of property, plant and equipment are:
+
+ (a) costs of opening a new facility;
+
+ (b) costs of introducing a new product or service (including costs of advertising and promotional activities);
+
+ (c) costs of conducting business in a new location or with a new class of customer (including costs of staff training); and
+
+ (d) administration and other general overhead costs.
+
+20 Recognition of costs in the carrying amount of an item of property, plant and equipment ceases when the item is in the location and condition necessary for it to be capable of operating in the manner intended by management. Therefore, costs incurred in using or redeploying an item are not included in the carrying amount of that item. For example, the following costs are not included in the carrying amount of an item of property, plant and equipment:
+
+ (a) costs incurred while an item capable of operating in the manner intended by management has yet to be brought into use or is operated at less than full capacity;
+
+ (b) initial operating losses, such as those incurred while demand for the item&rsquo;s output builds up; and
+
+ (c) costs of relocating or reorganising part or all of an entity&rsquo;s operations.
+
+21 Some operations occur in connection with the construction or development of an item of property, plant and equipment, but are not necessary to bring the item to the location and condition necessary for it to be capable of operating in the manner intended by management. These incidental operations may occur before or during the construction or development activities. For example, income may be earned through using a building site as a car park until construction starts. Because incidental operations are not necessary to bring an item to the location and condition necessary for it to be capable of operating in the manner intended by management, the income and related expenses of incidental operations are recognised in profit or loss and included in their respective classifications of income and expense.
+
+22 The cost of a self-constructed asset is determined using the same principles as for an acquired asset. If an entity makes similar assets for sale in the normal course of business, the cost of the asset is usually the same as the cost of constructing an asset for sale (see Ind AS 2). Therefore, any internal profits are eliminated in arriving at such costs. Similarly, the cost of abnormal amounts of wasted material, labour, or other resources incurred in self-constructing an asset is not included in the cost of the asset. Ind AS 23, Borrowing Costs, establishes criteria for the recognition of interest as a component of the carrying amount of a self-constructed item of property, plant and equipment.
+
+22A Bearer plants are accounted for in the same way as self-constructed items of property, plant and equipment before they are in the location and condition necessary to be capable of operating in the manner intended by management. Consequently, references to &lsquo;construction&rsquo; in this Standard should be read as covering activities that are necessary to cultivate the bearer plants before they are in the location and condition necessary to be capable of operating in the manner intended by management.
+
+ Measurement of cost
+
+ 23 The cost of an item of property, plant and equipment is the cash price equivalent at the recognition date. If payment is deferred beyond normal credit terms, the difference between the cash price equivalent and the total payment is recognised as interest over the period of credit unless such interest is capitalised in accordance with Ind AS 23.
+
+ 24 One or more items of property, plant and equipment may be acquired in exchange for a non-monetary asset or assets, or a combination of monetary and non-monetary assets. The following discussion refers simply to an exchange of one non-monetary asset for another, but it also applies to all exchanges described in the preceding sentence. The cost of such an item of property, plant and equipment is measured at fair value unless (a) the exchange transaction lacks commercial substance or (b) the fair value of neither the asset received nor the asset given up is reliably measurable. The acquired item is measured in this way even if an entity cannot immediately derecognise the asset given up. If the acquired item is not measured at fair value, its cost is measured at the carrying amount of the asset given up.
+
+ 25 An entity determines whether an exchange transaction has commercial substance by considering the extent to which its future cash flows are expected to change as a result of the transaction. An exchange transaction has commercial substance if:
+
+ (a) the configuration (risk, timing and amount) of the cash flows of the asset received differs from the configuration of the cash flows of the asset transferred; or
+
+ (b) the entity-specific value of the portion of the entity&rsquo;s operations affected by the transaction changes as a result of the exchange; and
+
+ (c) the difference in (a) or (b) is significant relative to the fair value of the assets exchanged.
+
+For the purpose of determining whether an exchange transaction has commercial substance, the entity-specific value of the portion of the entity&rsquo;s operations affected by the transaction shall reflect post -tax cash flows. The result of these analyses may be clear without an en tity having to perform detailed calculations.
+
+ 26 The fair value of an asset is reliably measurable if (a) the variability in the range of reasonable fair value measurements is not significant for that asset or (b) the probabilities of the various estimates wi thin the range can be reasonably assessed and used when measuring fair value. If an entity is able to measure reliably the fair value of either the asset received or the asset given up, then the fair value of the asset given up is used to measure the cost of the asset received unless the fair value of the asset received is more clearly evident.
+
+ 27 Omitted6
+
+ 28 7The carrying amount of an item of property, plant and equipment may be reduced by Government grants in accordance with Ind AS 20, Accounting for Government Grants and Disclosure of Government Assistance.
+
+Measurement after recognition
+
+ 29 An entity shall choose either the cost model in paragraph 30 or the revaluation model in paragraph 31 as its accounting policy and shall apply that policy to an entire class of property, plant and equipment.
+
+Cost model
+
+ 30 After recognition as an asset, an item of property, plant and equipment shall be carried at its cost less any accumulated depreciation and any accumulated impairment losses.
+
+ Revaluation model
+
+ 31 After recognition as an asset, an item of property, plant and equipment whose fair value can be measured reliably shall be carried at a revalued amount, being its fair value at the date of the revaluation less any subsequent accumulated depreciation and subsequent accumulated impairment losses. Revaluations shall be made with sufficient regularity to ensure that the carrying amount does not differ materially from that which would be determined using fair value at the end of the reporting period.
+
+ 32 [Refer Appendix 1].
+
+33 [Refer Appendix 1].
+
+ 34 The frequency of revaluations depends upon the changes in fair values of the items of property, plant and equipment being revalued. When the fair value of a revalued asset differs materially from its carrying amount, a further revaluation is required. Some items of property, plant and equipment experience significant and volatile changes in fair value, thus necessitating annual revaluation. Such frequent revaluations are unnecessary for items of property, plant and equipment with only insignificant changes in fair value. Instead, it may be necessary to revalue the item only every three or five years.
+
+ 35 When an item of property, plant and equipment is revalued, the carrying amount of that asset is adjusted to the revalued amount. At the date of the revaluation, the asset is treated in one of the following ways:
+
+ (a) the gross carrying amount is adjusted in a manner that is consistent with the revaluation of the carrying amount of the asset. For example, the gross carrying amount may be restated by reference to observable market data or it may be restated proportionately to the change in the carrying amount. The accumulated depreciation at the date of the revaluation is adjusted to equal the difference between the gross carrying amount and the carrying amount of the asset after taking into account accumulated impairment losses; or
+
+ (b) the accumulated depreciation is eliminated against the gross carrying amount of the asset.
+
+The amount of the adjustment of accumulated depreciation forms part of the increase or decrease in carrying amount that is accounted for in accordance with paragraphs 39 and 40.
+
+ 36 If an item of property, plant and equipment is revalued, the entire class of property, plant and equipment to which that asset belongs shall be revalued.
+
+ 37 A class of property, plant and equipment is a grouping of assets of a similar nature and use in an entity&rsquo;s operations. The following are examples of separate classes:
+
+ (a) land;
+
+ (b) land and buildings;
+
+ (c) machinery;
+
+ (d) ships;
+
+ (e) aircraft;
+
+ (f) motor vehicles;
+
+ (g) furniture and fixtures;
+
+ (h) office equipment; and
+
+ (i) bearer plants.
+
+ 38 The items within a class of property, plant and equipment are revalued simultaneously to avoid selective revaluation of assets and the reporting of amounts in the financial statements that are a mixture of costs and values as at different dates. However, a class of assets may be revalued on a rolling basis provided revaluation of the class of assets is completed within a short period and provided the revaluations are kept up to date.
+
+ 39 If an asset&rsquo;s carrying amount is increased as a result of a revaluation, the increase shall be recognised in other comprehensive income and accumulated in equity under the heading of revaluation surplus. However, the increase shall be recognised in profit or loss to the extent that it reverses a revaluation decrease of the same asset previously recognised in profit or loss.
+
+ 40 If an asset&rsquo;s carrying amount is decreased as a result of a revaluation, the decrease shall be recognised in profit or loss. However, the decrease shall be recognised in other comprehensive income to the extent of any credit balance existing in the revaluation surplus in respect of that asset. The decrease recognised in other comprehensive income reduces the amount accumulated in equity under the heading of revaluation surplus.
+
+ 41 The revaluation surplus included in equity in respect of an item of property, plant and equipment may be transferred directly to retained earnings when the asset is derecognised. This may involve transferring the whole of the surplus when the asset is reti red or disposed of. However, some of the surplus may be transferred as the asset is used by an entity. In such a case, the amount of the surplus transferred would be the difference between depreciation based on the revalued carrying amount of the asset and depreciation based on the asset&rsquo;s original cost. Transfers from revaluation surplus to retained earnings are not made through profit or loss.
+
+ 42 The effects of taxes on income, if any, resulting from the revaluation of property, plant and equipment are recognised and disclosed in accordance with Ind AS 12, Income Taxes.
+
+Depreciation
+
+ 43 Each part of an item of property, plant and equipment with a cost that is significant in relation to the total cost of the item shall be depreciated separately.
+
+ 44 8An entity allocates the amount initially recognised in respect of an item of property, plant and equipment to its significant parts and depreciates separately each such part. For example, it may be appropriate to depreciate separately the airframe and engines of an aircraft. Similarly, if an entity acquires property, plant and equipment subject to an operating lease in which it is the lessor, it may be appropriate to depreciate separately amounts reflected in the cost of that item that are attributable to favourable or unfavourable lease terms relative to market terms.
+
+ 45 A significant part of an item of property, plant and equipment may have a useful life and a depreciation method that are the same as the useful life and the depreciation method of another significant part of that same item. Such parts may be grouped in determining the depreciation charge.
+
+ 46 To the extent that an entity depreciates separately some parts of an item of property, plant and equipment, it also depreciates separately the remainder of the item. The remainder consists of the parts of the item that are individually not significant. If an entity has varying expectations for these parts, approximation techniques may be necessary to depreciate the remainder in a manner that faithfully represents the consumption pattern and/or useful life of its parts.
+
+ 47 An entity may choose to depreciate separately the parts of an item that do not have a cost that is significant in relation to the total cost of the item.
+
+ 48 The depreciation charge for each period shall be recognised in profit or loss unless it is included in the carrying amount of another asset.
+
+ 49 The depreciation charge for a period is usually recognised in profit or loss. However, sometimes, the future economic benefits embodied in an asset are absorbed in producing other assets. In this case, the depreciation charge constitutes part of the cost of the other asset and is included in its carrying amount. For example, the depreciation of manufacturing plant and equipment is included in the costs of conversion of inventories (see Ind AS 2). Similarly, depreciation of property, plant and equipment used for development activities may be included in the cost of an intangible asset recognised in accordance with Ind AS 38, Intangible Assets.
+
+Depreciable amount and depreciation period
+
+ 50 The depreciable amount of an asset shall be allocated on a systematic basis over its useful life.
+
+ 51 The residual value and the useful life of an asset shall be reviewed at least at each financial year-end and, if expectations differ from previous estimates, the change(s) shall be accounted for as a change in an accounting estimate in accordance with Ind AS 8, Accounting Policies, Changes in Accounting Estimates and Errors.
+
+ 52 Depreciation is recognised even if the fair value of the asset exceeds its carrying amount, as long as the asset&rsquo;s residual value does not exceed its carrying amount. Repair and maintenance of an asset do not negate the need to depreciate it.
+
+ 53 The depreciable amount of an asset is determined after deducting its residual value. In practice, the residual value of an asset is often insignificant and therefore immaterial in the calculation of the depreciable amount.
+
+ 54 The residual value of an asset may increase to an amount equal to or greater than the asset&rsquo;s carrying amount. If it does, the asset&rsquo;s depreciation charge is zero unless and until its residual value subsequently decreases to an amount below the asset&rsquo;s carrying amount.
+
+ 55 Depreciation of an asset begins when it is available for use, ie when it is in the location and condition necessary for it to be capable of operating in the manner intended by management. Depreciation of an asset ceases at the earlier of the date that the asset is classified as held for sale (or included in a disposal group that is classified as held for sale) in accordance with Ind AS 105 and the date that the asset is derecognised. Therefore, depreciation does not cease when the asset becomes idle or is retired from active use unless the asset is fully depreciated. However, under usage methods of depreciation the depreciation charge can be zero while there is no production.
+
+ 56 The future economic benefits embodied in an asset are consumed by an entity principally through its use. However, other factors, such as technical or commercial obsolescence and wear and tear while an asset remains idle, often result in the diminution of the economic benefits that might have been obtained from the asset. Consequently, all the following factors are considered in determining the useful life of an asset:
+
+ (a) expected usage of the asset. Usage is assessed by reference to the asset&rsquo;s expected capacity or physical output.
+
+ (b) expected physical wear and tear, which depends on operational factors such as the number of shifts for which the asset is to be used and the repair and maintenance programme, and the care and maintenance of the asset while idle.
+
+ (c) technical or commercial obsolescence arising from changes or improvements in production, or from a change in the market demand for the product or service output of the asset. Expected future reductions in the selling price of an item that was produced using an asset could indicate the expectation of technical or commercial obsolescence of the asset, which, in turn, might reflect a reduction of the future economic benefits embodied in the asset.
+
+ (d) legal or similar limits on the use of the asset, such as the expiry dates of related leases.
+
+ 57 The useful life of an asset is defined in terms of the asset&rsquo;s expected utility to the entity. The asset management policy of the entity may involve the disposal of assets after a specified time or after consumption of a specified proportion of the future economic benefits embodied in the asset. Therefore, the useful life of an asset may be shorter than its economic life. The estimation of the useful life of the asset is a matter of judgement based on the experience of the entity with similar assets.
+
+ 58 Land and buildings are separable assets and are accounted for separately, even when they are acquired together. With some exceptions, such as quarries and sites used for landfill, land has an unlimited useful life and therefore is not depreciated. Buildings have a limited useful life and therefore are depreciable assets. An increase in the value of the land on which a building stands does not affect the determination of the depreciable amount of the building.
+
+ 59 If the cost of land includes the costs of site dismantlement, removal and restoration, that portion of the land asset is depreciated over the period of benefits obtained by incurring those costs. In some cases, the land itself may have a limited useful life, in which case it is depreciated in a manner that reflects the benefits to be derived from it.
+
+Depreciation method
+
+ 60 The depreciation method used shall reflect the pattern in which the asset&rsquo;s future economic benefits are expected to be consumed by the entity.
+
+ 61 The depreciation method applied to an asset shall be reviewed at least at each financial year-end and, if there has been a significant change in the expected pattern of consumption of the future economic benefits embodied in the asset, the method shall be changed to reflect the changed pattern. Such a change shall be accounted for as a change in an accounting estimate in accordance with Ind AS 8.
+
+ 62 A variety of depreciation methods can be used to allocate the depreciable amount of an asset on a systematic basis over its useful life. These methods include the straight-line method, the diminishing balance method and the units of production method. Straight -line depreciation results in a constant charge over the useful life if the asset&rsquo;s residual value does not change. The diminishing balance method results in a decreasing charge over the useful life. The units of production method results in a charge based on the expected use or output. The entity selects the method that most closely reflects the expected pattern of consumption of the future economic benefits embodied in the asset. That method is applied consistently from period to period unless there is a change in the expected pattern of consumption of those future economic benefits.
+
+ 62A A depreciation method that is based on revenue that is generated by an activity that includes the use of an asset is not appropriate. The revenue generated by an activity that includes the use of an asset generally reflects factors other than the consumption of the economic benefits of the asset. For example, revenue is affected by other inputs and processes, selling activities and changes in sales volumes and prices. The price component of revenue may be affected by inflation, which has no bearing upon the way in which an asset is consumed.
+
+ Impairment
+
+ 63 To determine whether an item of property, plant and equipment is impaired, an entity applies Ind AS 36, Impairment of Assets. That Standard explains how an entity reviews the carrying amount of its assets, how it determines the recoverable amount of an asset, and when it recognises, or reverses the recognition of, an impairment loss.
+
+64 [Refer Appendix 1]
+
+Compensation for impairment
+
+ 65 Compensation from third parties for items of property, plant and equipment that were impaired, lost or given up shall be included in profit or loss when the compensation becomes receivable.
+
+ 66 Impairments or losses of items of property, plant and equipment, related claims for or payments of compensation from third parties and any subsequent purchase or construction of replacement assets are separate economic events and are accounted for separately as follows:
+
+ (a) impairments of items of property, plant and equipment are recognised in accordance with Ind AS 36;
+
+ (b) derecognition of items of property, plant and equipment retired or disposed of is determined in accordance with this Standard;
+
+ (c) compensation from third parties for items of property, plant and equipment that were impaired, lost or given up is included in determining profit or loss when it becomes receivable; and
+
+ (d) the cost of items of property, plant and equipment restored, purchased or constructed as replacements is determined in accordance with this Standard.
+
+Derecognition
+
+ 67 The carrying amount of an item of property, plant and equipment shall be derecognised:
+
+ (a) on disposal; or
+
+ (b) when no future economic benefits are expected from its use or disposal.
+
+ 68 9The gain or loss arising from the derecognition of an item of property, plant and equipment shall be included in profit or loss when the item is derecognised (unless Ind AS 116, Leases, requires otherwise on a sale and leaseback). Gains shall not be classified as revenue.
+
+ 68A 10However, an entity that, in the course of its ordinary activities, routinely sells items of property, plant and equipment that it has held for rental to others shall transfer such assets to inventories at their carrying amount when they cease to be rented and become held for sale. The proceeds from the sale of such assets shall be recognised as revenue in accordance with Ind AS 115, Revenue from Contracts with Customers. Ind AS 105 does not apply when assets that are held for sale in the ordinary course of business are transferred to inventories.
+
+ 69 11The disposal of an item of property, plant and equipment may occur in a variety of ways (eg by sale, by entering into a finance lease or by donation). The date of disposal of an item of property, plant and equipment is the date the recipient obtains control of that item in accordance with the requirements for determining when a performance obligation is satisfied in Ind AS 115. Ind AS 116 applies to disposal by a sale and leaseback.
+
+ 70 If, under the recognition principle in paragraph 7, an entity recognises in the carrying amount of an item of property, plant and equipment the cost of a replacement for part of the item, then it derecognises the carrying amount of the replaced part regardless of whether the replaced part had been depreciated separately. If it is not practicable for an entity to determine the carrying amount of the replaced part, it may use the cost of the replacement as an indication of what the cost of the replaced part was at the time it was acquired or constructed.
+
+ 71 The gain or loss arising from the derecognition of an item of property, plant and equipment shall be determined as the difference between the net disposal proceeds, if any, and the carrying amount of the item.
+
+72 12The amount of consideration to be included in the gain or loss arising from the derecognition of an item of property, plant and equip ment is determined in accordance with the requirements for determining the transaction price in paragraphs 47-72 of Ind AS 115. Subsequent changes to the estimated amount of the consideration included in the gain or loss shall be accounted for in accordance with the requirements for changes in the transaction price in Ind AS 115.
+
+Disclosure
+
+ 73 The financial statements shall disclose, for each class of property, plant and equipment:
+
+ (a) the measurement bases used for determining the gross carrying amount;
+
+ (b) the depreciation methods used;
+
+ (c) the useful lives or the depreciation rates used;
+
+ (d) the gross carrying amount and the accumulated depreciation (aggregated with accumulated impairment losses) at the beginning and end of the period; and
+
+ (e) a reconciliation of the carrying amount at the beginning and end of the period showing:
+
+ (i) additions;
+
+ (ii) assets classified as held for sale or included in a disposal group classified as held for sale in accordance with Ind AS 105 and other disposals;
+
+ (iii) acquisitions through business combinations;
+
+ (iv) increases or decreases resulting from revaluations under paragraphs 31, 39 and 40 and from impairment losses recognised or reversed in other comprehensive income in accordance with Ind AS 36;
+
+ (v) impairment losses recognised in profit or loss in accordance with Ind AS 36;
+
+ (vi) impairment losses reversed in profit or loss in accordance with Ind AS 36;
+
+ (vii) depreciation;
+
+ (viii) the net exchange differences arising on the translation of the financial statements from the functional currency into a different presentation currency, including the translation of a foreign operation into the presentation currency of the reporting entity; and
+
+ (ix) other changes.
+
+ 74 The financial statements shall also disclose:
+
+ (a) the existence and amounts of restrictions on title, and property, plant and equipment pledged as security for liabilities;
+
+ (b) the amount of expenditures recognised in the carrying amount of an item of property, plant and equipment in the course of its construction;
+
+ (c) the amount of contractual commitments for the acquisition of property, plant and equipment; and
+
+ (d) if it is not disclosed separately in the statement of profit and loss, the amount of compensation from third parties for items of property, plant and equipment that were impaired, lost or given up that is included in profit or loss.
+
+ 75 Selection of the depreciation method and estimation of the useful life of assets are matters of judgement. Therefore, disclosure of the methods adopted and the estimated useful lives or depreciation rates provides users of financial statements with information that allows them to review the policies selected by management and enables comparisons to be made with other entities. For similar reasons, it is necessary to disclose:
+
+ (a) depreciation, whether recognised in profit or loss or as a part of the cost of other assets, during a period; and
+
+ (b) accumulated depreciation at the end of the period.
+
+ 76 In accordance with Ind AS 8 an entity discloses the nature and effect of a change in an accounting estimate that has an effect in the current period or is expected to have an effect in subsequent periods. For property, plant and equipment, such disclosure may arise from changes in estimates with respect to:
+
+ (a) residual values;
+
+ (b) the estimated costs of dismantling, removing or restoring items of property, plant and equipment;
+
+ (c) useful lives; and
+
+ (d) depreciation methods.
+
+ 77 If items of property, plant and equipment are stated at revalued amounts, the following shall be disclosed in addition to the disclosures required by Ind AS 113:
+
+ (a) the effective date of the revaluation;
+
+ (b) whether an independent valuer was involved;
+
+ (c) [Refer Appendix 1]
+
+ (d) [Refer Appendix 1]
+
+ (e) for each revalued class of property, plant and equipment, the carrying amount that would have been recognised had the assets been carried under the cost model; and
+
+ (f) the revaluation surplus, indicating the change for the period and any restrictions on the distribution of the balance to shareholders.
+
+ 78 In accordance with Ind AS 36 an entity discloses information on impaired property, plant and equipment in addition to the information required by paragraph 73(e)(iv)-(vi).
+
+ 79 Users of financial statements may also find the following information relevant to their needs:
+
+ (a) the carrying amount of temporarily idle property, plant and equipment;
+
+ (b) the gross carrying amount of any fully depreciated property, plant and equipment that is still in use;
+
+ (c) the carrying amount of property, plant and equipment retired from active use and not classified as held for sale in accordance with Ind AS 105; and
+
+ (d) when the cost model is used, the fair value of property, plant and equipment when this is materially different from the carrying amount.
+
+ Therefore, entities are encouraged to disclose these amounts.
+
+13Transitional Provisions
+
+80 *
+
+80A *
+
+80B *
+
+80C *
+
+Effective Date
+
+81 *
+
+81A *
+
+81B *
+
+81C *
+
+81D *
+
+81E *
+
+81F *
+
+81G *
+
+81H *
+
+81I *
+
+81J As a consequence of issuance of Ind AS 115, Revenue from Contracts with Customers, paragraphs 68A, 69, 72 are amended. An entity shall apply those amendments when it applies Ind AS 115.
+
+81K 14Omitted*
+
+81L Ind AS 116 deleted paragraphs 4 and 27 and paragraph 3 of Appendix C and amended paragraphs 5, 10, 44, 68-69 and paragraph 2 of Appendix A. An entity shall apply those amendments when it applies Ind AS 116.
+
+Appendix A
+
+ Changes in Existing Decommissioning, Restoration and Similar Liabilities
+
+This Appendix is an integral part of the Ind AS.
+
+Background
+
+1 Many entities have obligations to dismantle, remove and restore items of property, plant and equipment. In this Appendix such obligations are referred to as &lsquo;decommissioning, restoration and similar liabilities&rsquo;. Under Ind AS 16, the cost of an item of property, plant and equipment includes the initial estimate of the costs of dismantling and removing the item and restoring the site on which it is located, the obligation for which an entity incurs either when the item is acquired or as a consequence of having used the item during a particular period for purposes other than to produce inventories during that period. Ind AS 37 contains requirements on how to measure decommissioning, restoration and similar liabilities. This Appendix provides guidance on how to account for the effect of changes in the measurement of existing decommissioning, restoration and similar liabilities.
+
+Scope
+
+2 This Appendix applies to changes in the measurement of any existing decommissioning, restoration or similar liability that is both:
+
+ (a) 15recognised as part of the cost of an item of property, plant and equipment in accordance with Ind AS 16 or as part of the cost of a right-of-use asset in accordance with Ind AS 116; and
+
+ (b) recognised as a liability in accordance with Ind AS 37.
+
+For example, a decommissioning, restoration or similar liability may exist for decommissioning a plant, rehabilitating environmental damage in extractive industries, or removing equipment.
+
+Issue
+
+3 This Appendix addresses how the effect of the following events that change the measurement of an existing decommissioning, restoration or similar liability should be accounted for:
+
+ (a) a change in the estimated outflow of resources embodying economic benefits (eg cash flows) required to settle the obligation;
+
+ (b) a change in the current market-based discount rate as defined in paragraph 47 of Ind AS 37 (this includes changes in the time value of money and the risks specific to the liability); and
+
+ (c) an increase that reflects the passage of time (also referred to as the unwinding of the discount).
+
+Accounting Principles
+
+4 Changes in the measurement of an existing decommissioning, restoration and similar liability that result from changes in the estimated timing or amount of the outflow of resources embodying economic benefits required to settle the obligation, or a change in the discount rate, shall be accounted for in accordance with paragraphs 5-7 below.
+
+5 If the related asset is measured using the cost model:
+
+ (a) subject to (b), changes in the liability shall be added to, or deducted from, the cost of the related asset in the current period.
+
+ (b) the amount deducted from the cost of the asset shall not exceed its carrying amount. If a decrease in the liability exceeds the carrying amount of the asset, the excess shall be recognised immediately in profit or loss.
+
+ (c) if the adjustment results in an addition to the cost of an asset, the entity shall consider whether this is an indication that the new carrying amount of the asset may not be fully recoverable. If it is such an indication, the entity shall test the asset for impairment by estimating its recoverable amount, and shall account for any impairment loss, in accordance with Ind AS 36.
+
+6 If the related asset is measured using the revaluation model:
+
+ (a) changes in the liability alter the revaluation surplus or deficit previously recognised on that asset, so that:
+
+ (i) a decrease in the liability shall (subject to (b)) be recognised in other comprehensive income and increase the revaluation surplus within equity, except that it shall be recognised in profit or loss to the extent that it reverses a revaluation deficit on the asset that was previously recognised in profit or loss;
+
+ (ii) an increase in the liability shall be recognised in profit or loss, except that it shall be recognised in other comprehensive income and reduce the revaluation surplus within equity to the extent of any credit balance existing in the revaluation surplus in respect of that asset.
+
+ (b) in the event that a decrease in the liability exceeds the carrying amount that would have been recognised had the asset been carried under the cost model, the excess shall be recognised immediately in profit or loss.
+
+ (c) a change in the liability is an indication that the asset may have to be revalued in order to ensure that the carrying amount does not differ materially from that which would be determined using fair value at the end of the reporting period. Any such revaluation shall be taken into account in determining the amounts to be recognised in profit or loss or in other comprehensive income under (a). If a revaluation is necessary, all assets of that class shall be revalued.
+
+ (d) Ind AS 1 requires disclosure in the statement of profit and loss of each component of other comprehensive income or expense. In complying with this requirement, the change in the revaluation surplus arising from a change in the liability shall be separately identified and disclosed as such.
+
+7 The adjusted depreciable amount of the asset is depreciated over its useful life. Therefore, once the related asset has reached the end of its useful life, all subsequent changes in the liability shall be recognised in profit or loss as they occur. This applies under both the cost model and the revaluation model.
+
+8 The periodic unwinding of the discount shall be recognised in profit or loss as a finance cost as it occurs. Capitalisation under Ind AS 23 is not permitted.
+
+ Appendix B
+
+Stripping Costs in the Production Phase of a Surface Mine
+
+This appendix is an integral part of the Ind AS.
+
+Background
+
+1. In surface mining operations, entities may find it necessary to remove mine waste materials (&lsquo;overburden&rsquo;) to gain access to mineral ore deposits. This waste removal activity is known as &lsquo;stripping&rsquo;.
+
+2. During the development phase of the mine (before production begins), stripping costs are usually capitalised as part of the depreciable cost of building, developing and constructing the mine. Those capitalised costs are depreciated or amortised on a systematic basis, usually by using the units of production method, once production begins.
+
+3. A mining entity may continue to remove overburden and to incur stripping costs during the production phase of the mine.
+
+4. The material removed when stripping in the production phase will not necessarily be a total waste; often it will be a combination of ore and waste. The ratio of ore to waste can range from uneconomic low grade to profitable high grade. Removal of material with a low ratio of ore to waste may produce some usable material, which can be used to produce inventory. This removal might also provide access to deeper levels of material that have a higher ratio of ore to waste. There can therefore be two benefits accruing to the entity from the stripping activity: usable ore that can be used to produce inventory and improved access to further quantities of material that will be mined in future periods.
+
+5. This Appendix considers when and how to account separately for these two benefits arising from the stripping activity, as well as how to measure these benefits both initially and subsequently.
+
+Scope
+
+6. This Appendix applies to waste removal costs that are incurred in surface mining activity during the production phase of the mine (&lsquo;production stripping costs&rsquo;).
+
+Issues
+
+7. This Appendix addresses the following issues:
+
+ (a) recognition of production stripping costs as an asset;
+
+ (b) initial measurement of the stripping activity asset; and
+
+ (c) subsequent measurement of the stripping activity asset.
+
+Accounting Principles
+
+Recognition of production stripping costs as an asset
+
+8. To the extent that the benefit from the stripping activity is realised in the form of inventory produced, the entity shall account for the costs of that stripping overburden removal activity in accordance with the principles of Ind AS 2, Inventories. To the extent the benefit is improved access to ore, the entity shall recognise these costs as a non-current asset, say, Stripping Activity Asset, if the criteria in paragraph 9 below are met.
+
+9. An entity shall recognise a stripping activity asset if, and only if, all of the following are met:
+
+ (a) it is probable that the future economic benefit (improved access to the ore body) associated with the stripping activity will flow to the entity;
+
+ (b) the entity can identify the component of the ore body for which access has been improved; and
+
+ (c) the costs relating to the stripping activity associated with that component can be measured reliably.
+
+10.The stripping activity asset shall be accounted for as an addition to, or as an enhancement of, an existing asset. In other words, the stripping activity asset will be accounted for as part of an existing asset.
+
+11. The stripping activity asset&rsquo;s classification as a tangible or intangible asset is the same as the existing asset. In other words, the nature of this existing asset will determine whether the entity shall classify the stripping activity asset as tangible or intangible.
+
+ Initial measurement of the stripping activity asset
+
+12. The entity shall initially measure the stripping activity asset at cost, this being the accumulation of costs directly incurred to perform the stripping activity that improves access to the identified component of ore, plus an allocation of directly attributable overhead costs. Examples of the types of costs that would be included as directly attributable overhead costs include an allocation of s alary costs of the mine supervisor overseeing that component of the mine, and the rental costs of any equipment that was hired specifically to perform the stripping activity. Some incidental operations may take place at the same time as the production stripping activity, but which are not necessary for the production stripping activity to continue as planned. The costs associated with these incidental operations shall not be included in the cost of the stripping activity asset. An example of such type of incidental operations would be building an access road in the area in which the stripping campaign is taking place.
+
+13. When the costs of the stripping activity asset and the inventory produced are not separately identifiable, the entity shall allocate the production stripping costs between the inventory produced and the stripping activity asset by using an allocation basis that is based on a relevant production measure. This production measure shall be calculated for the identified component of the ore body, and shall be used as a benchmark to identify the extent to which the additional activity of creating a future benefit has taken place. Examples of such measures include:
+
+ (a) cost of inventory produced compared with expected cost;
+
+ (b) volume of waste extracted compared with expected volume, for a given volume of ore production; and
+
+ (c) mineral content of the ore extracted compared with expected mineral content to be extracted, for a given quantity of ore produced.
+
+13A The production measure shall not be calculated using a basis that is based on sales values. A basis that is based on sales values, in the context of stripping costs, is inappropriate because it is not closely linked to the activity taking place. Furthermore, if the current sales price of the relevant material is used in determining the allocation basis, the same current sales price will be applied to the volume of the mineral in both the extracted ore and the identified component. Hence, the relevant variable will be the volume of mineral in both the extracted ore and the identified component, i.e., the current sales price will not change the allocation basis. Applying a future sales price basis involves practical difficulties. Identifying a future sales price for ore that will be mined in the future can be difficult, given the volatility of market prices for many minerals. Further complexities may arise when more than one mineral is present (whether by-products or joint products) when the ore is extracted.
+
+ Subsequent measurement of the stripping activity asset
+
+14. After initial recognition, the stripping activity asset shall be carried at either its cost or its revalued amount less depreciation or amortisation and less impairment losses, in the same way as the existing asset of which it is a part.
+
+15. The stripping activity asset shall be depreciated or amortised on a systematic basis, over the expected useful life of the identified component of the ore body that becomes more accessible as a result of the stripping activity. The units of production method shall be applied unless another method is more appropriate.
+
+16 The expected useful life of the identified component of the ore body that is used to depreciate or amortise the stripping activity asset will differ from the expected useful life that is used to depreciate or amortise the mine itself and the related life-of-mine assets. The exception to this are those limited circumstances when the stripping activity provides improved access to the whole of the remaining ore body. For example, this might occur towards the end of a mine&rsquo;s useful life when the identified component represents the final part of the ore body to be extracted.
+
+Appendix C
+
+References to matters contained in other Indian Accounting Standards
+
+This Appendix is an integral part of the Ind AS.
+
+ This appendix lists the appendices which are part of other Indian Accounting Standards and make reference to Ind AS 16, Property, Plant and Equipment.
+
+1 16Appendix D, Service Concession Arrangements contained in Ind AS 115, Revenue from Contracts with Customers.
+
+2 17Appendix E, Service Concession Arrangements: Disclosures contained in Ind AS 115, Revenue from Contracts with Customers.
+
+3 Omitted18
+
+4 Appendix A, Intangible Assets-Web Site Costs contained in Ind AS 38, Intangible Assets.
+
+ Appendix 1
+
+Note: This Appendix is not a part of the Indian Accounting Standard. The purpose of this Appendix is only to bring out the major differences, if any, between Indian Accounting Standard (Ind AS) 16 and the corresponding International Accounting Standard (IAS) 16, Property, Plant and Equipment, and IFRIC 1, Changes in Existing Decommissioning, Restoration and Similar Liabilities and IFRIC 20, Stripping Costs in the Production Phase of a Surface Mine issued by the International Accounting Standards Board.
+
+Comparison with IAS 16, Property, Plant and Equipment, IFRIC 1 and IFRIC 20
+
+1 The transitional provisions given in IAS 16 and IFRIC 1 and IFRIC 20 have not been given in Ind AS 16, since all transitional provisions related to Ind ASs, wherever considered appropriate have been included in Ind AS 101, First-time Adoption of Indian Accounting Standards corresponding to IFRS 1, First-time Adoption of International Financial Reporting Standards.
+
+2 Different terminology is used in this standard, eg, the term &lsquo;balance sheet&rsquo; is used instead of &lsquo;Statement of financial position&rsquo; and &lsquo;Statement of profit&rsquo; and loss is used instead of &lsquo;Statement of comprehensive income&rsquo;.
+
+3 19Omitted
+
+4 20The following paragraph numbers appear as &lsquo;Deleted&rsquo; in IAS 16. In order to maintain consistency with paragraph numbers of IAS 16, the paragraph numbers are retained in Ind AS 16:
+
+ (i) paragraph 4
+
+ (ii) paragraph 27
+
+ (iii) paragraphs 32-33
+
+ (iv) paragraph 64
+
+ (v) paragraph 77(c)-(d)
+
+5 Paragraphs 5 of Ind AS 16 has been modified, since Ind AS 40, Investment Property, prohibits the use of fair value model.
+
+6. Paragraph 12 of Appendix B has been modified and paragraph 13A of Appendix B has been added to provide guidance with regard to the requirements contained in the paragraphs 12 and 13.
+
+7. 21Paragraphs 80 to 80C of IAS 16 which deals with the transitional provisions have not been included in Ind AS 16 as all transitional provisions related to Ind ASs, wherever considered appropriate have been included in Ind AS 101, First-time Adoption of Indian Accounting Standards. Paragraphs 81 to 81I and 81K related to effective date have not been included in Ind AS 16 as these are not relevant in Indian context. However, in order to maintain consistency with paragraph numbers of IAS 16, these paragraph numbers are retained in Ind AS 16.
+
+8. 22In May, 2020, IASB had issued amendments in IAS 16 on proceeds before intended use to prohibit an entity from deducting from the cost of an item of property, plant and equipment the proceeds from selling items produced while bringing an item of property, plant and equipment to the location and condition necessary for it to be capable of operating in the manner intended by management. These amendments added paragraphs 20A, 74A, 80D and 81N and amended paragraphs 17(e) and 74 of IAS 16. The said amendments have not been made under Ind AS 16, however, paragraph 17(e) has been amended to clarify that excess of net sale proceeds of items produced over the cost of testing, if any, shall not be recognised in the profit or loss but deducted from the directly attributable costs considered as part of cost of an item of property, plant, and equipment.
+
+Footnotes
+
+ #This Ind AS was notified vide G.S.R. 111(E) dated 16th February, 2015 and was amended vide Notification No. G.S.R. 365(E) dated 30th March, 2016, G.S.R. 310(E) dated 28th March, 2018, G.S.R. 903(E) dated 20th September, 2018, G.S.R. 273(E) dated 30th March, 2019, G.S.R. 419(E) dated 18th June, 2021 and G.S.R. 255(E) dated 23rd March, 2022.
+
+ 1Refer Appendix 1. Omitted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 2Substituted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 3Substituted vide Notification No. G.S.R. 419(E) dated 18th June, 2021.
+
+ 4Substituted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 5Substituted vide Notification No. G.S.R. 255(E) dated 23rd March, 2022.
+
+ 6Refer Appendix 1.Omitted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 7Substituted vide Notification No. G.S.R. 903(E) dated 20th September, 2018.
+
+ 8Substituted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 9Substituted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 10Substituted vide Notification No. G.S.R. 365(E) dated 30th March, 2016 and, thereafter, substituted vide Notification No. G.S.R. 310(E) dated 28 th March, 2018.
+
+ 11Substituted vide Notification No. G.S.R. 365(E) dated 30th March, 2016 and, thereafter, substituted vide Notification No. G.S.R. 310(E) dated 28 th March, 2018 and G.S.R. 273(E) dated 30th March, 2019.
+
+ 12Substituted vide Notification No. G.S.R. 365(E) dated 30th March, 2016 and, thereafter, substituted vide Notification No. G.S.R. 310(E) dated 28 th March, 2018.
+
+ 13Headings and paragraphs 80-81J inserted vide Notification No. G.S.R. 310(E) dated 28th March, 2018.
+
+* Refer Appendix 1
+
+ 14Paragraphs 81K-81L inserted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 15Substituted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 16Substituted vide Notification No. G.S.R. 365(E) dated 30th March, 2016 and, thereafter, substituted vide Notification No. G.S.R. 310(E) dated 28th March, 2018.
+
+ 17Substituted vide Notification No. G.S.R. 365(E) dated 30th March, 2016 and, thereafter, substituted vide Notification No. G.S.R. 310(E) dated 28 th March, 2018.
+
+ 18Omitted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 19Omitted vide Notification No. G.S.R. 903(E) dated 20th September, 2018.
+
+ 20Substituted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 21Inserted vide Notification No. G.S.R. 310(E) dated 28th March, 2018 and, thereafter, substituted vide Notification No. G.S.R. 273(E) dated 30th March, 2019.
+
+ 22 Inserted vide Notification No. G.S.R. 255(E) dated 23rd March, 2022.
+
+ Trace a Member
+
+Official Directory
+
+Web Mail
+
+Contact Us
+
+ICAI Motto
+
+ |

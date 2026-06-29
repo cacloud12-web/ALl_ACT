@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "generatedAt": "2026-06-27T12:52:24.884Z",
+  "root": "data",
+  "acts": {
+    "companies": {
+      "file": "data/companies-act.json",
+      "label": "Companies Act 2013",
+      "available": true,
+      "chapters": 36,
+      "sections": 527
+    },
+    "dpdp": {
+      "file": "data/dpdp-act.json",
+      "label": "DPDP Act 2023",
+      "available": true,
+      "chapters": 9,
+      "sections": 44
+    },
+    "epf": {
+      "file": "data/epf-act.json",
+      "label": "EPF & MP Act 1952",
+      "available": true,
+      "chapters": 1,
+      "sections": 68
+    },
+    "esi": {
+      "file": "data/esi-act.json",
+      "label": "ESI Act 1948",
+      "available": true,
+      "chapters": 8,
+      "sections": 135
+    },
+    "fema": {
+      "file": "data/fema-act.json",
+      "label": "FEMA Act 1999",
+      "available": true,
+      "chapters": 8,
+      "sections": 52
+    },
+    "gratuity": {
+      "file": "data/gratuity-act.json",
+      "label": "Payment of Gratuity Act 1972",
+      "available": true,
+      "chapters": 1,
+      "sections": 19
+    },
+    "gst": {
+      "file": "data/gst-cgst.json",
+      "label": "GST Act 2017",
+      "available": true,
+      "chapters": 21,
+      "sections": 174
+    },
+    "income-tax-1961": {
+      "file": "data/income-tax-1961.json",
+      "label": "Income Tax Act 1961",
+      "available": true,
+      "chapters": 24,
+      "sections": 592
+    },
+    "income-tax-2025": {
+      "file": "data/income-tax-2025.json",
+      "label": "Income Tax Bill 2025",
+      "available": true,
+      "chapters": 23,
+      "sections": 536
+    },
+    "it-act": {
+      "file": "data/it-act.json",
+      "label": "IT Act 2000",
+      "available": true,
+      "chapters": 14,
+      "sections": 125
+    },
+    "labour": {
+      "file": "data/labour-code.json",
+      "label": "Labour Codes 2019",
+      "available": true,
+      "chapters": 9,
+      "sections": 69
+    },
+    "llp": {
+      "file": "data/llp-act.json",
+      "label": "LLP Act 2008",
+      "available": true,
+      "chapters": 15,
+      "sections": 88
+    },
+    "mca-rules": {
+      "file": "data/mca-rules.json",
+      "label": "MCA Rules 2014",
+      "available": true,
+      "chapters": 3,
+      "sections": 20
+    },
+    "pmla": {
+      "file": "data/pmla-act.json",
+      "label": "PMLA Act 2002",
+      "available": true,
+      "chapters": 11,
+      "sections": 81
+    },
+    "professional-tax": {
+      "file": "data/professional-tax-act.json",
+      "label": "Professional Tax Act 1975",
+      "available": true,
+      "chapters": 1,
+      "sections": 41
+    },
+    "shop-establishment": {
+      "file": "data/shop-establishment-act.json",
+      "label": "Shop & Establishment Act 2017",
+      "available": true,
+      "chapters": 8,
+      "sections": 40
+    },
+    "banking-regulation": {
+      "file": "data/banking-regulation-act.json",
+      "label": "Banking Regulation Act 1949",
+      "available": true,
+      "chapters": 1,
+      "sections": 133
+    },
+    "consumer-protection": {
+      "file": "data/consumer-protection-act.json",
+      "label": "Consumer Protection Act 2019",
+      "available": true,
+      "chapters": 8,
+      "sections": 107
+    },
+    "msme-development": {
+      "file": "data/msme-development-act.json",
+      "label": "MSME Development Act 2006",
+      "available": true,
+      "chapters": 6,
+      "sections": 32
+    },
+    "insolvency-bankruptcy": {
+      "file": "data/insolvency-bankruptcy-code.json",
+      "label": "Insolvency & Bankruptcy Code 2016",
+      "available": true,
+      "chapters": 1,
+      "sections": 282
+    },
+    "ind-as": {
+      "file": "data/ind-as/ind-as.json",
+      "label": "Ind AS — Indian Accounting Standards",
+      "available": true,
+      "chapters": 3,
+      "sections": 43
+    },
+    "icai-vs": {
+      "file": "data/icai-vs/icai-vs.json",
+      "label": "ICAI Valuation Standards",
+      "available": true,
+      "chapters": 4,
+      "sections": 10
+    },
+    "irs-409a": {
+      "file": "data/irs-409a/irs-409a.json",
+      "label": "IRC Section 409A — Deferred Compensation",
+      "available": true,
+      "chapters": 2,
+      "sections": 7
+    }
+  },
+  "auxiliary": {
+    "sectionForms": "data/section-forms.json",
+    "incomeTaxSectionMap": "data/income-tax-section-map.json",
+    "formManifest": "FORM_OF_ALL_ACT/manifest.json"
+  },
+  "skipped": []
+}
